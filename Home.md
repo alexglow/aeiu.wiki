@@ -9,9 +9,9 @@
     * o  
 
 ### symbols  
-* grounding  
-    * roots  
-    * industry  
+* [[grounding]]  
+    * [[roots]]  
+    * [[industry]]  
 * flow  
     * fortune  
     * renaissance  
