@@ -10,8 +10,8 @@
 
 ### symbols  
 * [[grounding]]  
-    * [[roots]]  
     * [[industry]]  
+    * [[roots]]  
 * flow  
     * [[renaissance]]  
     * fortune  
