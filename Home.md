@@ -12,7 +12,7 @@
 * [[grounding]]  
     * [[industry]]  
     * [[roots]]  
-* flow  
+* [[flow]]  
     * [[renaissance]]  
     * [[fortune]]  
 * delight  
