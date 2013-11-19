@@ -8,4 +8,7 @@ It balances [[adventure]]! You need roots as a place to come back to, to give yo
 * Don't be a dick
 * If you're gonna be stupid, you've gotta be tough.
 
+**symbol**
+This one pretty clearly implies different support structures you build.  
+But it really comes from the [Hackpen Hill crop circle](http://www.cropcircleconnector.com/2012/hackpenhill3/hackpenhill2012c.html), which I visited in 2012 with my sibling, in the county where we were born.  
 ![roots](https://raw.github.com/alexglow/aeiu/master/symbols/roots.png)
