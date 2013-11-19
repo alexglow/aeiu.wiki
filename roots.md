@@ -10,5 +10,5 @@ It balances [[adventure]]! You need roots as a place to come back to, to give yo
 
 **symbol**  
 This one pretty clearly implies different support structures you can build up.  
-But it really comes from the [Hackpen Hill crop circle](http://www.cropcircleconnector.com/2012/hackpenhill3/hackpenhill2012c.html), which I visited in 2012 with my sibling, in the county where we were born.  
+But it really comes from the [Hackpen Hill crop circle](http://www.cropcircleconnector.com/2012/hackpenhill3/hackpenhill2012c.html), which I visited in 2012 with my sibling Andy, in the county where we were born.  
 ![roots](https://raw.github.com/alexglow/aeiu/master/symbols/roots.png)
