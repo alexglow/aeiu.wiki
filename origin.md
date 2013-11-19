@@ -1,6 +1,8 @@
-The true root of the issue is that Alzheimer's runs in my family, and while I have only a crude understanding of it, I know that physical and mental exertion helps keep it away. Even if you don't have the genetic predisposition, living a certain way can help keep you healthy for [much longer](http://people.umass.edu/~psyc241/langerrodin.pdf) -- effectively extending your life.
+The true root of the mythology is that Alzheimer's runs in my family, and while I have only a crude understanding of it, I know that physical and mental exertion helps keep it away. Even if you don't have the genetic predisposition, living a certain way can help keep you healthy for [much longer](http://people.umass.edu/~psyc241/langerrodin.pdf) -- effectively extending your life.
 
-Alzheimer's, senility, forgetting your newer friends and family and who you are: these are the Nothing.  
+And what's the worst-case scenario here? Oh noooo, you built a life full of love, excitement, courage, and novelty for NOTHING.  
+
+What a sap.  
 
 --
 
