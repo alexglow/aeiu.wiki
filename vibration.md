@@ -1,4 +1,5 @@
-What's a vibration? A set of wrinkles in something, that changes over time.  
+**What's a vibration?**  
+A set of wrinkles in something, that changes over time.  
 
 Living is all about wrinkles.  
 Wrinkles in your face, from smiling and crying.  
