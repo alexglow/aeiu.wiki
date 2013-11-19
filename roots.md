@@ -2,9 +2,9 @@ Friends, family, places you care about.
 Things you've invested your time and heart into.  
 Physical and mental artifacts thereof.  
 
-Be good to your friends.
+Be good to your friends, and gracious to any opponents you may have. (Yeah, that's not always possible. But that's why we have ideals, right? It's a mythology. I'm not fighting Gorgons over here.)  
 
-Roots balances [[adventure]]! You need them as a place to come back to, to give you courage for adventures. When you've positioned yourself strongly, you have more leeway to take risks.
+Roots balance [[adventure]]! You need them as a place to come back to, to give you courage for adventures. When you've positioned yourself strongly, you have more leeway to take risks.
 
 **tenets**
 * Don't be a dick
