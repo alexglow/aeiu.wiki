@@ -2,10 +2,10 @@
 
 ### factions
 * the [[aeiu]]  
-    * [[the Blue|the-blue]]  
+    * the [[Blue|the-blue]]  
     * vibration  
 * the [[ooblies]]  
-    * [[the Nothing|the-nothing]]  
+    * the [[Nothing|the-nothing]]  
     * [[o]]  
 
 ### symbols  
