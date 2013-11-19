@@ -1,3 +1,5 @@
+This is probably the most hokey-sounding section. Read at your own risk.
+
 **What's a vibration?**  
 A set of wrinkles in something, that changes over time.  
 
@@ -14,7 +16,8 @@ On a macro level, one is still beating time. Tingling with electrical nerve impu
 A person is maybe one particular node where a lot of different types of vibration intersect.  
 When you talk to another person, or are even near them, you create an impact on their life; tiny or grand, this influences them, and they influence you - even if only by sitting in a particular spot, which might cause you not to sit there.  
 By casting the light in a certain way.  
-The way you are is made up of a millionty billionty influences from your genetics, from your parents, from other creatures. Sorta like an audio filter that shapes the waves that pass through it.  
+The way you are is made up of a millionty billionty influences from your genetics, from your parents, from other creatures.  
+So, maybe a person is like an audio filter that shapes the waves that pass through it, and transmits them. But every object has its own resonant frequency as well.  
 When you interact with someone, you influence them in some way, and that's made up of all your previous influences. And that affects the other person, and from then on, they contain a little of your frequency. Maybe they retell your stupid joke about the brick. Maybe they act a little more surly to others for the rest of the day. But that influence ripples on through, diminishing at each remove.  
 
 **What's oblivion?**  
@@ -25,5 +28,8 @@ Well, that got morbid.
 But, just: don't fade away.
 
 ### Further ramblings
-**Souvenirs**: adventure-[[kipple]] and friendship-[[kipple]]. Things that have sentimental meaning are like tuning forks, resonating from some kind of experience or relationship that they pertain to: a gift you were given, a scar from that time with the tree. But on their own, just from visual examination, they don't seem to mean anything obvious. Like icons, like sacred places.  
 **[[Holograms|holograms]]**
+**Souvenirs:** adventure-[[kipple]], friendship-[[kipple]]. Things that have sentimental meaning are like tuning forks, resonating from some kind of experience or relationship that they pertain to: a gift you were given, a scar from that time with the tree. But on their own, just from visual examination, they don't seem to mean anything obvious. Like icons, like sacred places.  
+**States of matter:** I arrived at the "vibration" thing eight years ago, and took it rather more seriously at the time. The conceit is: we know of (basically) four states of matter, and they progress from the most concrete/stable/low-energy to the most yielding/entropic/high-energy in this order: solid, liquid, gas, plasma. So, what comes next? (Science knows. But I didn't.) And what's the "highest" level?  
+From a crude grasp of string theory, a few other concepts, and a bit of creativity, we conclude that the most essential form of matter is simply a vibration. Everything is, at some incredibly basic level, made simply of some kind of energy.  
+**Electricity:** Electricity is just a word for the movement of electrons. These movements drive your heart.
