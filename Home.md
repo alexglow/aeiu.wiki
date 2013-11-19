@@ -21,4 +21,4 @@
 
 ### readings
 * tenets  
-* scripture  
+* [[scripture]]  
