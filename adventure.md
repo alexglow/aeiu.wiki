@@ -9,6 +9,8 @@ Adventure's complement is [[roots]]. Bonds are strengthened by shared adversity.
 **tenets**
 * "Get amongst it!" - Bear  
 * "yes" - Ping
+* Get out of the frying pan; get into the fire
+* Let's get infamous!
 
 **symbol**  
 This one is based on the top of [Sutro Tower](http://en.wikipedia.org/wiki/Sutro_Tower). I'll explain later (just get in the car!).  
