@@ -7,7 +7,8 @@ Each adventure is like a minigame that you complete to gain a bunch of XP. Testi
 Adventure's complement is [[roots]]. Bonds are strengthened by shared adversity.  
 
 **tenets**
-* "Get amongst it!" - Bear
+* "Get amongst it!" - Bear  
+* "yes" - Ping
 
 **symbol**  
 This one is based on the top of [Sutro Tower](http://en.wikipedia.org/wiki/Sutro_Tower). I'll explain later (just get in the car!).  
