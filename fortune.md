@@ -9,7 +9,7 @@ Of course, [[we're all in it together|roots]], and you should [[do your best|ind
 Once in a while, take a step back and consider all the ways that you are ridiculously lucky.  
 
 **tenets**  
-* make your own luck!
+* make your own luck
 * all in!
 
 **symbol**  
