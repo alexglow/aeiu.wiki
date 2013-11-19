@@ -3,7 +3,7 @@ Scripture is any piece of art that seems to fit with our general scheme here.
 ### Music
 * [Hold On Tight](https://www.youtube.com/watch?v=ErK17-ZwCo8)
 
-### Poetry
+### Words
 **Edmund Pollard**  
 Edgar Lee Masters, _The Spoon River Anthology_
 
@@ -46,7 +46,7 @@ In grass and tender sprouts:
 It will not suffice you."  
 But the ass only grinned at him from the green place.  
 
-**Thing from Yes, The People!**
+**Excerpt from _The People, Yes_**  
 Carl Sandburg - as reproduced on the ceiling of the Graffiti Alley in Ann Arbor, MI.
 
 This old anvil laughs at many broken hammers.  
@@ -55,7 +55,12 @@ The fireborn are at home in fire.
 The stars make no noise,  
 You can't hinder the wind from blowing.  
 Time is a great teacher.  
-Who can live without hope?  
+Who can live without hope? 
 
-### Books
+**Excerpt from _Walden_**  
+Henry David Thoreau
+
+If the day and the night are such that you greet them with joy, and life emits a fragrance like flowers and sweet-scented herbs, is more elastic, more starry, more immortal — that is your success. All nature is your congratulation, and you have cause momentarily to bless yourself. 
+
+### Larger groups of words
 * Momo (Michael Ende)
