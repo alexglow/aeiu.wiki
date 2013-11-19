@@ -1,3 +1,11 @@
 The true root of the issue is that Alzheimer's runs in my family, and while I have only a crude understanding of it, I know that physical and mental exertion helps keep it away. Even if you don't have the genetic predisposition, living a certain way can help keep you healthy for [much longer](http://people.umass.edu/~psyc241/langerrodin.pdf) -- effectively extending your life.
 
-Alzheimer's, senility, forgetting your newer friends and family and who you are: these are the Nothing.
+Alzheimer's, senility, forgetting your newer friends and family and who you are: these are the Nothing.  
+
+--
+
+Like anything else, this isn't really to be taken seriously. The divisions are made-up, but I like devising systems and organizing things and inventing symbols for them.  
+
+The structure is debatable, too... an ego at the center? Even if you define it as a point of awareness, there's that whole conundrum of "you're unconscious for part of the time you sleep, so if your identity as a being is made of awareness, do you go away?"
+
+So, you achieve the Society's highest level by leaving it. (This excellent solution was suggested by Ryan Saul.)
