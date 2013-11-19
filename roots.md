@@ -7,3 +7,5 @@ It balances [[adventure]]! You need roots as a place to come back to, to give yo
 **tenets**
 * Don't be a dick
 * If you're gonna be stupid, you've gotta be tough.
+
+![roots](https://raw.github.com/alexglow/aeiu/master/symbols/roots.png)
