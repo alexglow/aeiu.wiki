@@ -1,8 +1,10 @@
+Aeiu: a person who lives for curiosity, mental and physical development, wonder and exploration, and strong interpersonal ties. Aeiu have been around since the dawn of humanity. You do not need to be in the Society to be an Aeiu. Most are not.
+
 Aeiu work to promote the [noos](http://en.wikipedia.org/wiki/Nous) (as in "nootropics").  
 Take all the vowels - but with no o's - and you get AEIU. (And sometimes, "why?")  
 It's pronounced "I-you". We're all in this together!  
 
-Aeiu have been around for all of history - actually, longer. An Aeiu strengthens their noos, and those around them, through curiosity, activity, exploration, and so forth.  
-The great thing is, the stronger you make yourself, the more you inspire others. Simply by living your own life to the fullest, you cause a [[ripple effect|vibration]] in the world. (Although you might also seek to be a direct force for good!)  
+An Aeiu works to advance their noos, and those around them.
+Fortunately, the stronger you make yourself, in a positive way, the more you inspire others. Simply by living your own life to the fullest, you cause a [[ripple effect|vibration]] in the world. (Although you might also seek to be a direct force for good!)  
 
 Being an Aeiu is kind of about transmitting [[vibrations|vibration]] and jumping out into [[the blue]].
