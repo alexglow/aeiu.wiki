@@ -6,7 +6,7 @@
     * vibration  
 * the [[ooblies]]  
     * the nothing  
-    * o  
+    * [[o]]  
 
 ### symbols  
 * [[grounding]]  
