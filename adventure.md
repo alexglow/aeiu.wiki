@@ -1,6 +1,6 @@
-Have adventures! Go out and do stuff in the world; explore; hurt yourself. 
+Have adventures! Go out and do stuff in the world; explore; hurt yourself. Delight in it! It's different, it's novel, it makes you feel alive. Put some wear on that body, and make it your own. Distinguish yourself with your own pattern of scars; that way, if you ever lose yourself, you can find your way back. Like stars in the sky.  
 
-Its complement is [[roots]]. Roots are strengthened by shared adventure.  
+Adventure's complement is [[roots]]. Bonds are strengthened by shared adversity.  
 
 **tenets**
 * "Get amongst it!" - Bear
