@@ -1,6 +1,10 @@
 Scripture is any piece of art that seems to fit with our general scheme here.
 
-### Edmund Pollard
+### Music
+* [Hold On Tight](https://www.youtube.com/watch?v=ErK17-ZwCo8)
+
+### Poetry
+**Edmund Pollard**  
 Edgar Lee Masters, _The Spoon River Anthology_
 
 I would I had thrust my hands of flesh  
@@ -26,7 +30,7 @@ You will die, no doubt, but die while living
 In depths of azure, rapt and mated,  
 Kissing the queen-bee, Life!  
 
-### Untitled
+**Untitled**  
 Stephen Crane
 
 A man toiled on a burning road,  
