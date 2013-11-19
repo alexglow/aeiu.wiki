@@ -3,6 +3,9 @@ Scripture is any piece of art that seems to fit with our general scheme here.
 ### Music
 * [Hold On Tight](https://www.youtube.com/watch?v=ErK17-ZwCo8)
 
+### Large groups of words
+* Momo (Michael Ende)
+
 ### Words
 **Edmund Pollard**  
 Edgar Lee Masters, _The Spoon River Anthology_
@@ -61,6 +64,3 @@ Who can live without hope?
 Henry David Thoreau
 
 If the day and the night are such that you greet them with joy, and life emits a fragrance like flowers and sweet-scented herbs, is more elastic, more starry, more immortal — that is your success. All nature is your congratulation, and you have cause momentarily to bless yourself. 
-
-### Larger groups of words
-* Momo (Michael Ende)
