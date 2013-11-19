@@ -3,6 +3,6 @@ Take all the vowels - but with no o's - and you get AEIU. (And sometimes, "why?"
 It's pronounced "I-you".  
 
 You and I, we're Aeiu! Aeiu have been around for all of history - actually, longer. An Aeiu strengthens their noos, and those around them, through curiosity, activity, exploration, and so forth.  
-The great thing is, the stronger you make yourself, the more you inspire others. Simply by living your own life to the fullest, you cause a [[vibrations|ripple effect]] in the world. (Although you might also seek to be a direct force for good!)  
+The great thing is, the stronger you make yourself, the more you inspire others. Simply by living your own life to the fullest, you cause a [[ripple effect|vibrations]] in the world. (Although you might also seek to be a direct force for good!)  
 
 Being an Aeiu is kind of about transmitting [[vibrations]] and jumping out into [[the blue]].
