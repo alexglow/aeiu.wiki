@@ -8,7 +8,7 @@ Roots balance [[adventure]]! You need them as a place to come back to, to give y
 
 **tenets**
 * Don't be a dick
-* If you're gonna be stupid, you've gotta be tough.
+* If you're gonna be stupid, you've gotta be tough - [Matt's dad](https://github.com/coffeemanmatt)
 * [Always be a little kinder than is necessary](http://en.wikiquote.org/wiki/J._M._Barrie)
 
 **symbol**  
