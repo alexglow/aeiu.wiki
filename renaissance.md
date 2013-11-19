@@ -9,5 +9,6 @@ Renaissance balances [[curiosity]]. You need to be able to to pull yourself up o
 **tenets**
 * stranger is stronger!
 
+**symbol**  
+This one is based on the Banzai Institute logo. It also kinda resembles the symbol for radioactivity (which can beget mutation).  
 ![renaissance](https://raw.github.com/alexglow/aeiu/master/symbols/renaissance.png)  
-The symbol for this one is based on the Banzai Institute logo. It also kinda resembles the symbol for radioactivity (which can beget mutation).
