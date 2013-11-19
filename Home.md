@@ -1,4 +1,4 @@
-The Aeiu Society was founded in 2013, to elevate humanity and counter the ooblies.
+The Aeiu Society was founded in 2013, to elevate humanity and counteract the ooblies.
 
 [[origin]]
 
