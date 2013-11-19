@@ -1,4 +1,4 @@
-The Aeiu Society was founded in 2013, to encourage resistance against the growing influence of the ooblies.
+The Aeiu Society was founded in 2013 to elevate humanity in the face of the ooblies' influence.
 
 [[origin]]
 
