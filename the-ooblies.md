@@ -1,0 +1,13 @@
+Ooblies: from "oublier", to forget.
+
+They want your life to be simple and free of identity. They'd like to soothe and smoothe out those wrinkles in your brain.  
+It makes it easier to sell stuff to you.  
+
+They will steal little bits of you. There are many ways to fight this, but chiefly: build onto yourself!  
+Build yourself with great variety; change and grow yourself.  
+
+This can be beneficial, like doctor fish nibbling away at the dead skin of your toes. No one can sustain a million different hobbies and still feel healthy.  
+But give them free rein, and they will be like piranha.  
+It's so easy to sit on the couch and reddit all day.  
+It's so disappointing when you try a new food and it isn't as good as the other thing you usually order.  
+You might get hurt.  
