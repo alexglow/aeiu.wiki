@@ -20,5 +20,5 @@
     * [[curiosity]]  
 
 ### readings
-* tenets  
+* [[tenets]]  
 * [[scripture]]  
