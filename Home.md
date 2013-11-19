@@ -1,10 +1,10 @@
 * [[origins]]
 
-### concepts
-* aeiu  
+### factions
+* [[aeiu]]  
     * the blue  
     * vibration  
-* the ooblies  
+* [[the ooblies]]  
     * the nothing  
     * o  
 
