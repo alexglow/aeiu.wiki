@@ -4,6 +4,8 @@ Alzheimer's, senility, forgetting your newer friends and family and who you are:
 
 --
 
+**caveat**
+
 Like anything else, this isn't really to be taken seriously. The divisions are made-up, but I like devising systems and organizing things and inventing symbols for them.  
 
 The structure is debatable, too... an ego at the center? Even if you define it as a point of awareness, there's that whole conundrum of "you're unconscious for part of the time you sleep, so if your identity as a being is made of awareness, do you go away?"
