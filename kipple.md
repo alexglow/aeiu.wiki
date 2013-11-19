@@ -1,6 +1,6 @@
 From Philip K. Dick: [kipple](http://www.urbandictionary.com/define.php?term=kipple).
 
-Seemingly useless things that pile up around us, accumulating out of nowhere, and with no apparent practical use.
+Seemingly useless things that pile up around us, accumulating out of nowhere, and with no apparent utility.
 
 I kind of like kipple. I tend to gather three types:  
 * **adventure-kipple** - Ticket stubs, ferry stubs, souvenirs from events I helped put on, cool geeky stickers, "neat" rocks. Invariably collected with an eye to some nebulous future project that never surfaces.  
