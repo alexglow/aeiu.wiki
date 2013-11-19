@@ -8,6 +8,7 @@ Renaissance balances [[curiosity]]. You need to be able to to pull yourself up o
 
 **tenets**
 * stranger is stronger!
+* everyone is a work in progress
 
 **symbol**  
 This one is based on the Banzai Institute logo. It also kinda resembles the symbol for radioactivity (which can beget mutation).  
