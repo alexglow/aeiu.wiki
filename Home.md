@@ -5,7 +5,7 @@
     * [[the Blue|the-blue]]  
     * vibration  
 * the [[ooblies]]  
-    * the nothing  
+    * [[the Nothing|the-nothing]]  
     * [[o]]  
 
 ### symbols  
