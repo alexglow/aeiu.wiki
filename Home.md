@@ -3,7 +3,7 @@
 ### factions
 * the [[aeiu]]  
     * the [[Blue|the-blue]]  
-    * vibration  
+    * [[vibration]]  
 * the [[ooblies]]  
     * the [[Nothing|the-nothing]]  
     * [[o]]  
