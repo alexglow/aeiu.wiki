@@ -2,6 +2,8 @@ Have adventures! Go out and do stuff in the world; explore; hurt yourself. Delig
 Especially so if it's unexpected.  
 Put some [wear](http://en.wikipedia.org/wiki/Wabi-sabi) on that body and make it your own. Distinguish yourself with your own pattern of scars; that way, if you ever lose yourself, you can find your way back. Use them to remember where you come from. Like stars in the sky.  
 
+Each adventure is like a minigame that you complete to gain a bunch of XP. Testing yourself, pushing your limits, puts you on the path to self-knowledge. And it makes you feel more secure, so that you can embark on smaller, everyday adventures.
+
 Adventure's complement is [[roots]]. Bonds are strengthened by shared adversity.  
 
 **tenets**
