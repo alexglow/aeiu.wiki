@@ -16,8 +16,8 @@
     * [[renaissance]]  
     * fortune  
 * delight  
-    * curiosity  
     * [[adventure]]  
+    * curiosity  
 
 ### readings
 * tenets  
