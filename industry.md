@@ -3,6 +3,7 @@ Industry is putting effort into things you care about. Working toward your goals
 Industry's complement is [[fortune]]. Not everything is achieved through work -- but you can increase your own luck by working toward what you want, paying attention to your environment, and spreading the word.
 
 **tenets**
+* Even the wingless can learn to fly.
 * The best way to complain is to make something!
 
 **symbol**  
