@@ -1,4 +1,4 @@
-The Nothing is where the ooblies live. They'll make a space inside you: an emptiness; an o thing; a nothing.  
+The Nothing is where the ooblies live. They'll make a space inside you: an emptiness -- an o thing -- a nothing.  
 
 A [hollow](http://allpoetry.com/poem/8453753-The-Hollow-Men-by-T_S__Eliot) space in the middle of your noos. They always need more space, and they'll fill it with mental trash.
 
