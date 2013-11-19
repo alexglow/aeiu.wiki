@@ -6,6 +6,6 @@ Adventure's complement is [[roots]]. Bonds are strengthened by shared adversity.
 **tenets**
 * "Get amongst it!" - Bear
 
-**symbol**
+**symbol**  
 This one is based on the top of Sutro Tower. I'll explain later (just get in the car!).  
 ![adventure](https://raw.github.com/alexglow/aeiu/master/symbols/adventure.png)
