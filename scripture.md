@@ -6,7 +6,7 @@ Scripture is any piece of art that seems to fit with our general scheme here.
 ### Large groups of words
 * Momo (Michael Ende)
 
-### Words
+### Smaller groups of words
 **Edmund Pollard**  
 Edgar Lee Masters, _The Spoon River Anthology_
 
