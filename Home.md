@@ -15,7 +15,7 @@
 * [[flow]]  
     * [[renaissance]]  
     * [[fortune]]  
-* delight  
+* [[delight]]  
     * [[adventure]]  
     * [[curiosity]]  
 
