@@ -2,11 +2,14 @@ Friends, family, places you care about.
 Things you've invested your time and heart into.  
 Physical and mental artifacts thereof.  
 
-It balances [[adventure]]! You need roots as a place to come back to, to give you courage for adventures. When you've positioned yourself strongly, you have more leeway to take risks.
+Be good to your friends.
+
+Roots balances [[adventure]]! You need them as a place to come back to, to give you courage for adventures. When you've positioned yourself strongly, you have more leeway to take risks.
 
 **tenets**
 * Don't be a dick
 * If you're gonna be stupid, you've gotta be tough.
+* [Always be a little kinder than is necessary](http://en.wikiquote.org/wiki/J._M._Barrie)
 
 **symbol**  
 This one pretty clearly implies different support structures you can build up.  
