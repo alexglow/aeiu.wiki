@@ -8,3 +8,5 @@ Renaissance balances [[curiosity]]. You need to be able to to pull yourself up o
 
 **tenets**
 * stranger is stronger!
+
+![renaissance](https://raw.github.com/alexglow/aeiu/master/symbols/renaissance.png)
