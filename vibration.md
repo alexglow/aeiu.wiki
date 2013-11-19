@@ -25,5 +25,5 @@ Well, that got morbid.
 But, just: don't fade away.
 
 ### Further ramblings
-**Souvenirs**: adventure-kipple and friendship-kipple. Things that have sentimental meaning are like tuning forks, resonating from some kind of experience or relationship that they pertain to: a gift you were given, a scar from that time with the tree. But on their own, just from visual examination, they don't seem to mean anything obvious. Like icons, like sacred places.  
+**Souvenirs**: adventure-[[kipple]] and friendship-[[kipple]]. Things that have sentimental meaning are like tuning forks, resonating from some kind of experience or relationship that they pertain to: a gift you were given, a scar from that time with the tree. But on their own, just from visual examination, they don't seem to mean anything obvious. Like icons, like sacred places.  
 **[[Holograms|holograms]]**
