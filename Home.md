@@ -1,4 +1,6 @@
-* [[origin]]
+The Aeiu Society was founded in 2013, to encourage resistance against the growing influence of the ooblies.
+
+[[origin]]
 
 ### factions
 * the [[aeiu]]  
