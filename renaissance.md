@@ -7,4 +7,4 @@ The poster child for renaissance is Buckaroo Banzai. Brain surgeon, rocket scien
 Renaissance balances [[curiosity]]. You need to be able to to pull yourself up out of what you're currently engrossed in: to adapt.
 
 **tenets**
-* ????
+* stranger is stronger!
