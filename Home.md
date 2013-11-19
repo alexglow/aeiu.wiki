@@ -1,4 +1,4 @@
-* [[origins]]
+* [[origin]]
 
 ### factions
 * the [[aeiu]]  
