@@ -44,4 +44,18 @@ All day stuffing your belly,
 Burying your heart  
 In grass and tender sprouts:  
 It will not suffice you."  
-But the ass only grinned at him from the green place.
+But the ass only grinned at him from the green place.  
+
+**Thing from Yes, The People!**
+Carl Sandburg - as reproduced on the ceiling of the Graffiti Alley in Ann Arbor, MI.
+
+This old anvil laughs at many broken hammers.  
+There are men who can't be bought.  
+The fireborn are at home in fire.  
+The stars make no noise,  
+You can't hinder the wind from blowing.  
+Time is a great teacher.  
+Who can live without hope?  
+
+### Books
+* Momo (Michael Ende)
