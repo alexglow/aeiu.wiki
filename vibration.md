@@ -28,7 +28,7 @@ Well, that got morbid.
 But, just: don't fade away.
 
 ### Further ramblings
-**[[Holograms|holograms]]**
+**[[Holograms|holograms]]**  
 **Souvenirs:** adventure-[[kipple]], friendship-[[kipple]]. Things that have sentimental meaning are like tuning forks, resonating from some kind of experience or relationship that they pertain to: a gift you were given, a scar from that time with the tree. But on their own, just from visual examination, they don't seem to mean anything obvious. Like icons, like sacred places.  
 **States of matter:** I arrived at the "vibration" thing eight years ago, and took it rather more seriously at the time. The conceit is: we know of (basically) four states of matter, and they progress from the most concrete/stable/low-energy to the most yielding/entropic/high-energy in this order: solid, liquid, gas, plasma. So, what comes next? (Science knows. But I didn't.) And what's the "highest" level?  
 From a crude grasp of string theory, a few other concepts, and a bit of creativity, we conclude that the most essential form of matter is simply a vibration. Everything is, at some incredibly basic level, made simply of some kind of energy.  
