@@ -4,7 +4,7 @@ Scripture is any piece of art that seems to fit with our general scheme here.
 * [Hold On Tight](https://www.youtube.com/watch?v=ErK17-ZwCo8)
 
 ### Large groups of words
-* Momo (Michael Ende)
+* _Momo_ (Michael Ende)
 
 ### Smaller groups of words
 **Edmund Pollard**  
