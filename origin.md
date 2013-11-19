@@ -4,7 +4,7 @@ Alzheimer's, senility, forgetting your newer friends and family and who you are:
 
 --
 
-**caveat**
+**caveat aeiu**
 
 Like anything else, this isn't really to be taken seriously. The divisions are made-up, but I like devising systems and organizing things and inventing symbols for them.  
 
