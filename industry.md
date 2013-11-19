@@ -5,6 +5,6 @@ Industry's complement is [[fortune]]. Not everything is achieved through work --
 **tenets**
 * The best way to complain is to make something!
 
-**symbol** 
+**symbol**  
 This one is based on a hex nut (used in building things). I'm told it also resembles some notations for the chemical formula of benzene, which is appropriately used for fuel.  
 ![industry](https://raw.github.com/alexglow/aeiu/master/symbols/industry.png)
