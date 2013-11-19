@@ -13,8 +13,8 @@
     * [[roots]]  
     * [[industry]]  
 * flow  
+    * [[renaissance]]  
     * fortune  
-    * renaissance  
 * delight  
     * curiosity  
     * [[adventure]]  
