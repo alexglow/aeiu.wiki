@@ -12,4 +12,4 @@ Like anything else, this isn't really to be taken seriously. The structures and 
 
 The structure is debatable, too... an ego at the center? Even if you define it as a point of awareness, there's that whole conundrum of "you're unconscious for part of the time you sleep, so if your identity as a being is made of awareness, do you go away?" And that's not even getting into the whole selflessness thing.
 
-Also, you achieve the Society's highest level by leaving it. How else can you have a Society built around exploration and flux? (This elegant solution was suggested by Ryan Saul.)
+Also, you achieve the Society's highest level by leaving it. How else could you have a Society built around exploration and flux? (This elegant solution was suggested by Ryan Saul.)
