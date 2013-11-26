@@ -12,5 +12,5 @@ Curiosity balances [[renaissance]]... it's nice to loop back around to things yo
 
 **symbol**  
 This is loosely based on a bumblebee. Supposedly curious, these amiable creatures will headbutt you to warn you before they might sting.  
-They're also part yellow - reminiscent of Curious Yellow, a central feather in one of my favorite books, VURT.  
+They're also part yellow - reminiscent of Curious Yellow, a central object in one of my favorite books, VURT.  
 ![curiosity](https://raw.github.com/alexglow/aeiu/master/symbols/curiosity.png)
