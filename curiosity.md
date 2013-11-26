@@ -2,6 +2,7 @@
 
 Wonder at the world; a desire to investigate, to become engrossed in things, to listen to other people.
 
+**balance**  
 Curiosity balances [[renaissance]]... it's nice to loop back around to things you've explored in the past, to dig deeper into old or established notions, to dive into your own psyche or that of another. To let yourself get sucked in. To stick with a craft for years, long enough to partially understand how much you don't know.
 
 **tenets**  
