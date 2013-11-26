@@ -7,7 +7,7 @@ Living is all about wrinkles.
 Wrinkles in your face, from smiling and crying.  
 Wrinkles in your brain, from exploring and learning.  
 Wrinkles in your fingertips, always unique - even among genetically identical people!  
-Wrinkles in the air, voices passing between us.  
+Wrinkles in the air, the sound of voices passing between us.  
 
 **What's the difference between an alive body and a not-alive one?**  
 On a macro level, one is still beating time. Tingling with electrical nerve impulses!
