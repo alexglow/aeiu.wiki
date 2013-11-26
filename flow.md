@@ -5,6 +5,10 @@ Go with the flow.
 
 Take it easy.
 
+Flow governs two different areas:  
+* [[renaissance]], or broadness/adaptability, and
+* [[fortune]].
+
 **symbol:**  
 It's based on a water molecule.
 
