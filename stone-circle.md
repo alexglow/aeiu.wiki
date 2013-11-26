@@ -14,7 +14,7 @@ Red, as may be clear, is your subconscious or dreaming mind. I generally find th
 
 You eventually return to the center stone, where there are steps that spiral up into the sky. Below this stone... well, you might just have to talk to me about that.
 
-Bonus art from eight years ago!!!!
+...Bonus art from eight years ago!!!!
 
 ![trilogy](https://raw.github.com/alexglow/aeiu/master/symbols/trilogy.png)
 
