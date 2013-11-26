@@ -5,7 +5,7 @@ Go with the flow.
 
 Take it easy.
 
-Flow governs two different areas:  
+**Flow** governs two different areas:  
 * [[renaissance]], or broadness/adaptability, and
 * [[fortune]].
 
