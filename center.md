@@ -1,4 +1,5 @@
-At the center is some light. Guess what! It's you!
+At the center is some light. Guess what! It's you!  
+Light acts like both a wave and a particle. ([Thanks, Mr. Hofstadter!](http://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach)) If you put the two together, it looks kinda like a question mark! Delightful.
 
 Pretentious, relevant couplet:  
 _As long as you've a shadow, there is light nearby.  
