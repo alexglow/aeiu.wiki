@@ -1,3 +1,7 @@
+"If you're gonna be stupid, you've gotta be tough." - This one came from my buddy [Matt](https://github.com/coffeemanmatt)'s dad, as related by Matt.  
+It doesn't say: don't be stupid.  
+It just means that you should be prepared to face the consequences of your actions.
+
 Have adventures! Go out and do stuff in the world; explore; hurt yourself. Delight in it! It's different, it's novel, it makes you feel alive.  
 Especially so if it's unexpected.  
 Put some [wear](http://en.wikipedia.org/wiki/Wabi-sabi) on that body and make it your own. Distinguish yourself with your own pattern of scars; that way, if you ever lose yourself, you can find your way back. Use them to remember where you come from. Like stars in the sky.  
