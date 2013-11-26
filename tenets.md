@@ -2,10 +2,10 @@ A tenet is any little axiom that seems to fit in with this general scheme we've 
 
 * "Get amongst it!" - Bear
 * "yes" - Ping
-* Stranger is stronger!
-* Nothing is poison!
+* Stranger is stronger
+* [[Nothing]] is poison
 * Even the wingless can learn to fly.
-* You're always doing something.
+* You're always doing something
 * Get out of the frying pan; get into the fire
 * look up!
 * LAUGH IRRESPONSIBLY
