@@ -8,6 +8,7 @@ Your afterlife is in your roots. I'm not really into the whole "consciousness co
 
 In the same way, build roots by letting yourself absorb parts of your community: values, shared experiences, points of view. You'll be richer!  
 
+**balance**  
 Roots balance [[adventure]]! You need them as a place to come back to, to give you courage for adventures. When you've positioned yourself strongly, you have more leeway to take risks.  
 
 **tenets**
