@@ -1,6 +1,6 @@
 The stone circle is a mental landscape I invented back in 2005, as a meditation space / coping-with-stuff mechanism. I didn't really feel like I needed it at the time, but thought it would be a useful resource.
 
-The idea is that it's a simple labyrinth. You start at the center stone, and walk directly down and toward the green lobe - which is a green, growing garden, a small forest of tall green plants - along the looping stone path. This three-lobed pattern is called a triquetra. The green area is about eight feet across.
+The idea is that it's a simple labyrinth. You start at the center stone, and walk directly down and toward the green lobe - which is a green, growing garden, a small forest of tall green plants - along the looping stone path. The path is made of dark grey stones set evenly into a lighter grey stone circle, and this three-lobed pattern is called a triquetra. The green planted area is about eight feet across.
 
 You continue along, moving through the center again on the way to a clear pool of water, rimmed in tile. As you pass the center stone, the next time you look back, you see that the garden has become a large matte green stone, slightly convex. The same happens with the pool, which becomes a blue stone as you loop back around past the center stone.
 
@@ -14,6 +14,6 @@ Red, as may be clear, is your subconscious or dreaming mind. I generally find th
 
 You eventually return to the center stone, where there are steps that spiral up into the sky. Below this stone... well, you might just have to talk to me about that.
 
-![stone](https://raw.github.com/alexglow/aeiu/master/symbols/stone%20bg4.png)
-
 ![trilogy](https://raw.github.com/alexglow/aeiu/master/symbols/trilogy.png)
+
+![stone](https://raw.github.com/alexglow/aeiu/master/symbols/stone%20bg4.png)
