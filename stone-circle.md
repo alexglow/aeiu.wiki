@@ -8,7 +8,7 @@ Finally, you approach a small bonfire, also about eight feet in diameter. This t
 
 The green is your earth: your body, which you relax as much as possible on your trip around the green lobe. If you want, you can step into the garden for a moment and become lost in a larger green forest. Step out again at any time you wish.
 
-Blue is your conscious mind, with thoughts flowing like water. You can sink down into the pool and find yourself in a safe bubble, immersed in warm water.
+Blue is your conscious mind, with thoughts flowing through. You can sink down into the pool and find yourself in a safe bubble, immersed in warm water.
 
 Red, as may be clear, is your subconscious or dreaming mind. I generally find the fire useful when dealing with negative emotions... rather than reject them, you can sit on or above the fire and feel them burn through you, ideally burning away.
 
