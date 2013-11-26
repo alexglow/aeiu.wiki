@@ -4,8 +4,8 @@ Light acts like both a wave and a particle. ([Thanks, Mr. Hofstadter!](http://en
 Are you a thing? A state? An action? Oh, man! Maybe all three! You could check out these meanderings on [[vibration]].
 
 Pretentious, relevant couplet:  
-_As long as you've a shadow, there is light nearby.  
-If you have no shadow, you must learn to shine._  
+_As long as you've a shadow, there is light nearby;  
+And if you have no shadow, then you must learn to shine._  
 This [[belief]] has actually helped me find courage sometimes at night.
 
 Alan Watts:  
