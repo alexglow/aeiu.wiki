@@ -10,10 +10,10 @@ Wrinkles in your fingertips, always unique - even among genetically identical pe
 Wrinkles in the air, the sound of voices carrying information and emotion. 
 
 **What's the difference between an alive body and a not-alive one?**  
-On a macro level, one is still beating time. Tingling with electrical nerve impulses!
+On a macro level, one is still beating time, tingling with electrical nerve impulses.
 
 **What's a person?**  
-A person is maybe one particular node where a lot of different types of vibration intersect.  
+A person is maybe one particular node (or [[center]]) where a lot of different types of vibration intersect.  
 When you talk to another person, or are even near them, you create an impact on their life; tiny or grand, this influences them, and they influence you - even if only by sitting in a particular spot, which might cause you not to sit there.  
 By casting the light in a certain way.  
 The way you are is made up of a millionty billionty influences from your genetics, from your parents, from other creatures.  
