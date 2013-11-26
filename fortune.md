@@ -1,12 +1,13 @@
 If you see something, and it feels right, and it's not the worst idea in the world, go for it!  
 
-Fortune balances [[industry]]. Sometimes you're just in the right place at the right time. Inspiration can strike when you're doing nothing at all. And even if you're working hard, it may just not be the right time for your thing yet.
-
 I guess a better phrase would be "the state of the entire universe, in all its coincidence and with all its weird little interactions that can turn out to be hugely significant to you." But is that really better?
 
 Of course, [[we're all in it together|roots]], and you should [[do your best|industry]] to ensure that others have the same opportunities for good fortune as you do. What appears to be "luck" can relate very strongly to where you were born, and to whom, and in what shape. So, be aware of that, just as you try to make the most of the hand you were dealt. Sometimes luck is unequal, because that's exactly what it is: windfalls and setbacks, not based on effort or merit, and thus totally unfair.  
 
 Once in a while, take a step back and consider all the ways that you are ridiculously lucky.  
+
+**balance**  
+Fortune balances [[industry]]. Sometimes you're just in the right place at the right time. Inspiration can strike when you're doing nothing at all. And even if you're working hard, it may just not be the right time for your idea yet.
 
 **tenets**  
 * make your own luck
