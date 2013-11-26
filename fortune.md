@@ -13,5 +13,5 @@ Once in a while, take a step back and consider all the ways that you are ridicul
 * all in!
 
 **symbol**  
-This is the first one I invented - before the Society, but after the Stone Circle. It's not satanist or anything. Just a reflection of the fact that I feel incredibly lucky... of course, I don't literally always roll sixes. But I basically always roll sixes.
+This is the first one I invented - before the Society, but after the [[Stone Circle]]. It's not satanist or anything. Just a reflection of the fact that I feel incredibly lucky... of course, I don't literally always roll sixes. But I basically always roll sixes.
 ![fortune](https://raw.github.com/alexglow/aeiu/master/symbols/fortune.png)
