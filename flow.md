@@ -4,3 +4,8 @@ Go with the flow.
 [Bruce Lee](http://en.wikiquote.org/wiki/Bruce_Lee)
 
 Take it easy.
+
+**symbol:**  
+It's based on a water molecule.
+
+![flow](https://raw.github.com/alexglow/aeiu/master/symbols/flow.png)
