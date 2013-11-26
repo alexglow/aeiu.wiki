@@ -4,3 +4,5 @@
 * Green: [[grounding]], composed of [[industry]] and [[roots]]  
 * Blue: [[flow]], composed of [[renaissance]] and [[fortune]]  
 * Red: [[delight]], composed of [[adventure]] and [[curiosity]]
+
+Each hex balances the one opposite.
