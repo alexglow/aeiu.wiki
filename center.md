@@ -3,7 +3,8 @@ Light acts like both a wave and a particle. ([Thanks, Mr. Hofstadter!](http://en
 
 Pretentious, relevant couplet:  
 _As long as you've a shadow, there is light nearby.  
-If you have no shadow, you must learn to shine._
+If you have no shadow, you must learn to shine._  
+This has actually helped me get through walking through dark areas, late at night.
 
 Alan Watts:  
 _You are a thing that the universe is doing, just as a wave is a thing that the ocean is doing._
