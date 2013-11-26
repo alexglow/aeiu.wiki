@@ -16,4 +16,4 @@ You eventually return to the center stone, where there are steps that spiral up 
 
 ![stone](https://raw.github.com/alexglow/aeiu/master/symbols/stone%20bg4.png)
 
-![trilogy](https://github.com/alexglow/aeiu/blob/master/symbols/trilogy.png)
+![trilogy](https://raw.github.com/alexglow/aeiu/master/symbols/trilogy.png)
