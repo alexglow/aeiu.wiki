@@ -10,6 +10,7 @@ Each adventure is like a minigame that you complete to gain a bunch of XP. Testi
 
 Also tied into this is the idea of minimizing regret. Sure, you should work on letting go of the very idea of regret. But in the meantime, take it this way: you regret most the things you didn't do. So, if you're on the fence, try jumping off!
 
+**balance**  
 Adventure's complement is [[roots]]. Bonds are strengthened by shared adversity.  
 
 **tenets**
