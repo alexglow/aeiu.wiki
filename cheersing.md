@@ -4,6 +4,6 @@ The ultimate expression of [[camaraderie|roots]], cheersing can be done wordless
 
 It consists of a simple gesture, with or without words. It creates a satisfying collision and a lovely clinking or ringing [[sound|vibration]]. It expresses gratitude for what you're consuming, appreciation for where you are, bonding over what you've been through together, and most simply, contentment to be around this particular group of people. We usually resolve to cheers first, and only afterward pick something to toast (if at all). That's how pure an expression of friendly affection it is.
 
-Toasting is great, too -- a moment of unselfishly celebrating someone in your midst or a shared accomplishment, something that brings you pride and pleasure as a group.
+Toasting is great, too -- a moment of unselfishly celebrating someone in your midst, treasured ones who are far away, or a shared accomplishment, something that brings you pride and pleasure as a group.
 
 It's a beautiful thing! Cheersing!
