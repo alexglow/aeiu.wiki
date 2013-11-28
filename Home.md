@@ -7,7 +7,7 @@ The Aeiu Society was founded in 2013, to elevate humanity and counteract the per
     * the [[Blue|the-blue]]  
     * [[vibration]]  
 * the [[ooblies]]  
-    * the [[Nothing|the-nothing]]  
+    * [[the Nothing]] 
     * [[o]]  
 
 ### [[symbols]]  
