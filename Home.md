@@ -4,7 +4,7 @@ The Aeiu Society was founded in 2013, to elevate humanity and counteract the per
 
 ### factions
 * the [[aeiu]]  
-    * the [[Blue|the-blue]]  
+    * [[the Blue]] 
     * [[vibration]]  
 * the [[ooblies]]  
     * [[the Nothing]] 
