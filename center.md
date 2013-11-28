@@ -1,5 +1,5 @@
 At the center is some light. Guess what! It's you!  
-Light acts like both a wave and a particle. ([Thanks, Mr. Hofstadter!](http://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach)) If you put the two together, it looks kinda like a question mark! Delightful.
+Light acts like both a wave and a particle. (Thanks, [Mr. Hofstadter!](http://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach)) If you put the two together, it looks kinda like a question mark! Delightful.
 
 Are you a thing? A state? An action? Oh, man! Maybe all three! You could check out these meanderings on [[vibration]].
 
