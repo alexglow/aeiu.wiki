@@ -12,4 +12,6 @@ So, I'll simply request your address and send some adventure-kipple your way. No
 ...That's the idea...  
 It will work out better in future, as I'll be thinking more about the adventure-kipple as I pick it up. I'll be making plans about what to do with it, which means I'll be thinking about you! Send me your address, and let me know what kinds of adventure-kipple you might like.
 
+I'm also cutting down on it by choosing transient kinds of kipple. Right now, that's embodied in my haircut - a collaborative effort by four of my friends. It's kipple that takes up no extra space; that I can hold onto because it shows up in photographs; kipple that's always around. The best kind! :)
+
 This whole page basically says "I'm a huge packrat"
