@@ -1,4 +1,4 @@
-The Aeiu's holy rite is cheersing.
+The [[Aeiu]]'s holy rite is cheersing.
 
 The ultimate expression of [[camaraderie|roots]], cheersing can be done wordlessly as a shared cultural method of expressing goodwill, or as an acknowledgment of much deeper-seated feelings that simply can't be expressed.
 
