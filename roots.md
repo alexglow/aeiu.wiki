@@ -2,7 +2,7 @@ Friends, family, places you care about.
 Things you've invested your time and heart into.  
 Physical and mental artifacts thereof.  
 
-Be good to your friends, and gracious to any opponents you may have. (Yeah, that's not always possible. But that's why we have ideals, right? It's a mythology. I'm not fighting Gorgons over here.)  
+Be good to your friends, and gracious to any opponents you may have. (Yeah, that's not always possible. But that's why we have ideals, right? This is a mythology. I'm not fighting Gorgons over here.)  
 
 Your afterlife is in your roots. I'm not really into the whole "consciousness continues after death". But all the little ways you impact the lives of those around you, all of these continue to affect their actions and stories and mannerisms after you leave, whether you're living or not. And this influences their interactions with other people, and your echo [[ripples|vibration]] on throughout humanity.  
 
