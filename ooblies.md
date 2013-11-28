@@ -1,7 +1,7 @@
 Ooblies: from "oublier", to forget.
 
 They want your life to be simple and free of identity. They'd like to soothe and smoothe out those wrinkles in your brain.  
-It makes it easier to sell stuff to you.  
+Ooblies are advertisers. Similarity makes it easier to market stuff to us.  
 
 They will steal little bits of you. There are many ways to fight this, but chiefly: build onto yourself!  
 Build yourself with great variety; change and grow yourself.  
