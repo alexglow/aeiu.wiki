@@ -8,16 +8,17 @@ Put some [wear](http://en.wikipedia.org/wiki/Wabi-sabi) on that body and make it
 
 Each adventure is like a minigame that you complete to gain a bunch of XP. Testing yourself, pushing your limits, puts you on the path to self-knowledge. And it makes you feel more secure, so that you can embark on smaller, everyday adventures.
 
-Also tied into this is the idea of minimizing regret. Sure, you should work on letting go of the very idea of regret. But in the meantime, take it this way: you regret most the things you didn't do. So, if you're on the fence, try jumping off!
+Also tied into this is the idea of minimizing regret. Sure, you should work on letting go of the very idea of regret. But in the meantime, take it this way: you regret most the things you didn't do. So, if you're on the fence, try jumping off!  
+Adventure is about letting yourself be embarrassingly happy, yet not begrudging yourself sadness. Letting yourself be a bit naïve sometimes, and taking the ups and downs as signs of being alive.
 
 **balance**  
-Adventure's complement is [[roots]]. Bonds are strengthened by shared adversity.  
+Adventure's complement is [[roots]]. Bonds are strengthened by shared adversity. Having a safe place to return to allows you to jump off!  
 
 **tenets**
 * "Get amongst it!" - Bear  
 * "yes" - Ping
 * Get out of the frying pan and get into the fire!
-* Live with intensity. (Let yourself be embarrassingly happy, but don't begrudge yourself sadness.)
+* Live with intensity!
 * Let's get INFAMOUS!
 
 **symbol**  
