@@ -55,7 +55,7 @@ Carl Sandburg - as reproduced on the ceiling of the Graffiti Alley in Ann Arbor,
 This old anvil laughs at many broken hammers.  
 There are men who can't be bought.  
 The fireborn are at home in fire.  
-The stars make no noise,  
+The stars make no noise.  
 You can't hinder the wind from blowing.  
 Time is a great teacher.  
 [Even the wingless can learn to fly.]  
