@@ -49,17 +49,17 @@ In grass and tender sprouts:
 It will not suffice you."  
 But the ass only grinned at him from the green place.  
 
-**Excerpt: _The People, Yes_**  
+**Excerpt (modified): _The People, Yes_**  
 Carl Sandburg - as reproduced on the ceiling of the Graffiti Alley in Ann Arbor, MI.
 
 This old anvil laughs at many broken hammers.  
-There are men who can't be bought.  
-The fireborn are at home in fire.  
+There are those who can't be bought.  
+The fire-trained are at home in fire.  
 The stars make no noise.  
 You can't hinder the wind from blowing.  
 Time is a great teacher.  
-[Even the wingless can learn to fly.]  
-Who can live without hope? 
+Even the wingless can learn to fly.  
+Who can live without hope?
 
 **Excerpt: _Walden_**  
 Henry David Thoreau
