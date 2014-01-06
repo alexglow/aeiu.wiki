@@ -7,7 +7,7 @@ Scripture is any piece of art that seems to fit with our general scheme here.
 * _Momo_ (Michael Ende)
 
 ### Smaller groups of words
-**Edmund Pollard**  
+**_Edmund Pollard_**  
 Edgar Lee Masters, _The Spoon River Anthology_
 
 I would I had thrust my hands of flesh  
