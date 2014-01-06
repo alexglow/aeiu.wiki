@@ -10,7 +10,7 @@ The Aeiu Society was founded in 2013, to elevate humanity and counteract the per
     * [[the Nothing]] 
     * [[o]]  
 
-### [[motives|symbols]]  
+### [[symbols]]  
 * [[grounding]]  
     * [[industry]]  
     * [[roots]]  
