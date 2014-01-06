@@ -58,6 +58,7 @@ The fireborn are at home in fire.
 The stars make no noise,  
 You can't hinder the wind from blowing.  
 Time is a great teacher.  
+[Even the wingless can learn to fly.]  
 Who can live without hope? 
 
 **Excerpt: _Walden_**  
