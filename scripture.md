@@ -49,7 +49,7 @@ In grass and tender sprouts:
 It will not suffice you."  
 But the ass only grinned at him from the green place.  
 
-**Excerpt from _The People, Yes_**  
+**Excerpt: _The People, Yes_**  
 Carl Sandburg - as reproduced on the ceiling of the Graffiti Alley in Ann Arbor, MI.
 
 This old anvil laughs at many broken hammers.  
@@ -60,7 +60,12 @@ You can't hinder the wind from blowing.
 Time is a great teacher.  
 Who can live without hope? 
 
-**Excerpt from _Walden_**  
+**Excerpt: _Walden_**  
 Henry David Thoreau
 
 If the day and the night are such that you greet them with joy, and life emits a fragrance like flowers and sweet-scented herbs, is more elastic, more starry, more immortal — that is your success. All nature is your congratulation, and you have cause momentarily to bless yourself. 
+
+**Excerpt: _Flowers for Algernon_**  
+Daniel Keyes  
+
+“Although we know the end of the maze holds death... I see now that the path I choose through that maze makes me what I am. I am not only a thing, but also a way of being -- one of many ways -- and knowing the paths I have followed and the ones left to take will help me understand what I am becoming.”
