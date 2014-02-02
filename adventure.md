@@ -1,14 +1,14 @@
 **If you're gonna be stupid, you've gotta be tough.** - This one came from my buddy [Matt](https://github.com/coffeemanmatt)'s dad, as related by Matt.  
 It doesn't say: don't be stupid.  
-It just means that you should be prepared to face the consequences of your actions.
+It just means that you should be prepared to face the consequences of your adventures.
 
-Have adventures! Go out and do stuff in the world; explore; hurt yourself. Delight in it! It's different, it's novel, it makes you feel alive.  
+So go exploring! Go out and do stuff in the world; fall in love; drop your guard; hurt yourself. Delight in it! It's different, it's novel, it makes you feel alive.  
 Especially so if it's unexpected.  
 Put some [wear](http://en.wikipedia.org/wiki/Wabi-sabi) on that body and make it your own. Distinguish yourself with your own pattern of scars; that way, if you ever lose yourself, you can find your way back. Use them to remember where you come from. Like stars in the sky.  
 
-Each adventure is like a minigame that you complete to gain a bunch of XP. Testing yourself, pushing your limits, puts you on the path to self-knowledge. And it makes you feel more secure, so that you can embark on smaller, everyday adventures.
+Each adventure is like a minigame that you complete to gain a load of XP. Testing yourself, pushing your limits, puts you on the path to self-knowledge. And it makes you feel more secure, so that you can embark on smaller, everyday adventures. After a while, that might even start to look like courage.
 
-Also tied into this is the idea of minimizing regret. Sure, you should work on letting go of the very idea of regret. But in the meantime, take it this way: you regret most the things you didn't do. So, if you're on the fence, try jumping off!  
+Also tied into this is the idea of minimizing regret. Sure, you might work on ditching the very concept of regret. But in the meantime, take it this way: you regret most the things you didn't do. So, if you're on the fence, pick a side and jump off!  
 Adventure is about letting yourself be embarrassingly happy, yet not begrudging yourself sadness. Letting yourself be a bit naïve sometimes, and taking the ups and downs as signs of being alive.
 
 **balance**  
