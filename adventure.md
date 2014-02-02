@@ -19,7 +19,8 @@ Adventure's complement is [[roots]]. Bonds are strengthened by shared adversity.
 * "yes" - Ping
 * Get out of the frying pan and get into the fire!
 * Live with intensity!
-* Let's get INFAMOUS!
+* Let's get INFAMOUS!  
+* "Screw it -- let's do it" - the Own crew
 
 **symbol**  
 This one is based on the top of [Sutro Tower](http://en.wikipedia.org/wiki/Sutro_Tower). I'll explain later (just get in the car!).  
