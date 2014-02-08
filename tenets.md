@@ -8,8 +8,8 @@ A tenet is any little axiom that seems to fit in with this general scheme we've 
 * You're always doing something
 * Get out of the frying pan; get into the fire
 * look up!
-* LAUGH IRRESPONSIBLY
-* If you're gonna be stupid, you've gotta be tough.
+* Laugh Irresponsibly
+* If you're gonna be stupid, you gotta be tough.
 * Fail by action!
 
 And, most generally:  
