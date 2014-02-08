@@ -12,6 +12,6 @@ A tenet is any little axiom that seems to fit in with this general scheme we've 
 * If you're gonna be stupid, you gotta be tough.
 * Fail by action!
 
-And, most generally:  
+And, most generally, the TL;DR of this entire thing:  
 1. Have adventures  
 2. Try not to be a dick  
