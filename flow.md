@@ -7,6 +7,8 @@ Wing it!
 
 I.e., go with the flow.
 
+* Follow your inspiration - swiftly guided by your intuition, informed by your heart, engaged with your mind
+
 **Flow** governs two different areas:  
 * [[renaissance]], or broadness/adaptability, and
 * [[fortune]].
