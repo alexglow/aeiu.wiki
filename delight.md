@@ -12,6 +12,6 @@ LAUGH IRRESPONSIBLY.
 A side-note on successful adventures. Go alone, go fast; Go together, go far.
 
 **symbol:**  
-This one is based on my standard posture: a person flailing their arms about, in what is hopefully a kind of self-expression.
+This one is based on my standard posture: a person flailing their arms about, in what is hopefully a kind of self-expression. It's also an abstract representation of someone throwing up the horns. \m/
 
 ![delight](https://raw.github.com/alexglow/aeiu/master/symbols/delight.png)
