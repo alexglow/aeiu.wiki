@@ -16,6 +16,7 @@ Go with the flow, if you're feeling it.
 * [[fortune]].
 
 **symbol:**  
-It's based on a water molecule.
+It's based on a water molecule.  
+It includes your current self-perception in the center, but shows that there are other options as well. Consider alternatives.
 
 ![flow](https://raw.github.com/alexglow/aeiu/master/symbols/flow.png)
