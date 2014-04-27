@@ -5,6 +5,8 @@ LAUGH IRRESPONSIBLY.
 
 "Broadcast your bliss to the world - radiate delight to make the world ignite, and the companions who share your path will follow, and your light will support one another." - Rich DDT
 
+***
+
 **Delight** gets broken down into two flavors:  
 * [[adventure]], or embracing adversity on the path to knowledge; and
 * [[curiosity]], which should be pretty obvious.
