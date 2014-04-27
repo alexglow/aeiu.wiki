@@ -5,7 +5,7 @@ Take it easy.
 
 Wing it!
 
-I.e., go with the flow.
+Go with the flow, if you're feeling it.
 
 "Follow your inspiration - swiftly guided by your intuition, informed by your heart, engaged with your mind." - Rich DDT
 
