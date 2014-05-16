@@ -15,3 +15,4 @@ It will work out better in future, as I'll be thinking more about the adventure-
 I'm also cutting down on this by choosing transient kinds of friendship-kipple. Right now, that's embodied in my haircut - a collaborative effort by four of my friends. It's kipple that takes up no extra space; that I can hold onto because it shows up in photographs; kipple that's always around. The best kind! :)
 
 This whole page basically says "I'm a huge packrat"
+[here is a good comic that is sort of about kipple](http://english.bouletcorp.com/2014/04/06/gastropode/)
