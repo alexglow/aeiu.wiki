@@ -16,7 +16,7 @@ But sometimes, it freezes me: it seems like there is so much interesting stuff t
 Well, settle down.  
 
 See: [SMBC's "11 Lifetimes" theory](http://www.smbc-comics.com/images/layoutFINAL.gif).  
-See: [Stan Lee and Spiderman](http://wiki.answers.com/Q/How_old_was_Stan_Lee_when_he_created_Spider-Man).
+See: [Stan Lee and Spiderman](http://wiki.answers.com/Q/How_old_was_Stan_Lee_when_he_created_Spider-Man).  
 See: [Late bloomers](http://en.wikipedia.org/wiki/Late_bloomer).
 
 And a couple of relevant entries from The Listserve:  
