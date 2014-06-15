@@ -5,7 +5,7 @@ It doesn't say: don't be stupid.
 It just means that you should be prepared to face the consequences of your adventures.
 
 Drop your guard; fall in love; hurt yourself. Delight in it! It's different, it's novel, it makes you feel alive. Relish that.  
-Especially if the unexpected occurs, which is really what adventure is about.  
+Especially if **the unexpected** occurs - which is really what adventure is about, no?  
 Put some [wear](http://en.wikipedia.org/wiki/Wabi-sabi) on that body and make it your own. Distinguish yourself with your own pattern of scars; that way, if you ever lose yourself, you can find your way back. Use these signs of your experiences to guide you. Like stars in the sky.  
 
 Each adventure is like a minigame that you complete to gain a load of XP. Testing yourself, pushing your limits, puts you on the path to self-knowledge. And it makes you feel more secure, so that you can embark on smaller, everyday adventures. After a while, that might even start to look like courage.
