@@ -14,6 +14,7 @@ Even unrequited love doesn't mean you come away with nothing. Exploit your sudde
 
 ### balance
 Roots balance [[adventure]]! You need them as a place to come back to, to give you courage for adventures. When you've positioned yourself strongly, you have more leeway to take risks.  
+
 Indomitable spirit is not a purely individualistic trait. It's based just as much on having your own support network - or, even better, a variety of support networks. Don't put all your eggs in one basket, and all that. 
 (Incidentally, this is why cults like the Jehovah's Witnesses are so poisonous: they cut you off from your existing support networks, and replace them with a [monolithic and tyrannical](http://www.jwfacts.com/watchtower/disfellowship-shunning.php) one.)
 
