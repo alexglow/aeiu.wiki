@@ -14,4 +14,4 @@ The structure is debatable, too... an ego at the center? Even if you define it a
 
 Also, you achieve the Society's highest level by leaving it. How else could you have a Society built around exploration and flux? (This elegant solution was suggested by Ryan Saul.)  
 
-And of course, [aging, in and of itself, isn't bad](https://github.com/alexglow/aeiu/wiki/time-travel). Just don't fade away.  
+And of course, [aging, in and of itself, isn't bad](https://github.com/alexglow/aeiu/wiki/time-travel). Just don't fade away...
