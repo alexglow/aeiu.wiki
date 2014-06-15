@@ -9,10 +9,11 @@ In a purely selfish light, supporting others makes you feel better about yoursel
 
 In the same way, build roots by letting yourself absorb parts of your community: values, [[shared experiences|cheersing]], points of view. You'll be richer!  
 
-###balance
+### balance
 Roots balance [[adventure]]! You need them as a place to come back to, to give you courage for adventures. When you've positioned yourself strongly, you have more leeway to take risks.  
 
-Also, crushes are a pretty great way to tie these two together. You know that feeling you get, when 
+Also, crushes are a pretty great way to tie these two together. You know that feeling you get, when you're into somebody - how everything they do and like becomes much more fascinating? Suddenly, you have an urge to explore everything they're into. That's amazing!  
+Unrequited love doesn't mean you come away with nothing. Exploit this sudden delight in new things. Build yourself up with it, and you'll _always_ get something out of a romantic experience.
 
 ### tenets
 * try not to be a dick.
