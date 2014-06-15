@@ -1,0 +1,31 @@
+Time moves on. Aging isn't a bad thing. Embrace it!
+
+## Time travel
+Relish the time that does pass! Set up time travel for yourself:
+* Memory is strongly associated with taste / smell and music.
+* If you're absolutely delighted with a thing right now, don't worry about oversaturating your experience with it. Listen to it on repeat, until you hate it. Eat it for days or weeks, until it makes you feel sick to think about it. Experience it as a constant background to your daily life.
+* Then, let yourself hate it. Like a stop bath for holograms or photographs, this puts a hard stop on the time frame.
+* Later, when it pops up again, one whiff or strain will bring back a million crystal-clear images of that period: the people you loved, the things you did, the places you visited... captured time in a bottle or tape.
+
+I'm experimenting with ways to do this intentionally with perfume. Having trouble finding good smells, though... I remember that Bilal used [tomato](http://cbihateperfume.com/shop/perfumes-a-to-z/103) for a while, to associate with somebody special.
+
+## You have plenty of time to do stuff.
+I struggle with a constant feeling of urgency, which is awesome because it compels me to DO THINGS! NOW!!  
+But sometimes, it freezes me: it seems like there is so much interesting stuff to do, and I don't know where to start, and there are little things holding up each process so that I'm not sure which is easiest and fastest to complete, and it seems like I rarely complete anything because there are always 18 _un_finished things I'm working on... and, and...  
+
+Well, settle down.  
+
+See: [SMBC's "11 Lifetimes" theory](http://www.smbc-comics.com/images/layoutFINAL.gif).  
+See: [Stan Lee and Spiderman](http://wiki.answers.com/Q/How_old_was_Stan_Lee_when_he_created_Spider-Man).
+See: [Late bloomers](http://en.wikipedia.org/wiki/Late_bloomer).
+
+And a couple of relevant entries from The Listserve:  
+* [Growing old is a privilege](http://thelistservearchive.com/2014/04/26/growing-old-is-a-privilege/) - Don't complain about having birthdays. (Yes yes, it's only a joke, etc.)  
+* [It's never too late](http://thelistservearchive.com/2014/05/09/its-never-too-late/) - A 40-ish single mom graduating with her master's degree.
+
+## The heat-death of the universe
+One day, it will all be gone. Everything will disintegrate eventually; everything will vanish, be smoothed over, relaxed and teased apart into its component subparticles. This is strangely comforting.
+
+Think about that mortifying thing you did. A, after a while, barely anybody even remembers it (unless you're famous); B, there's a whole world of other people to meet who have no idea; and C, someday, you will be gone, and so will they. Given the time span of the universe, how much does that idiotic thing matter? Who will remember it in seventy billion years (or however long)?  
+How much do you care about others' faux pas? Really care? If it's your enemy, you might delight in it.  
+If somebody else brings up your embarrassing story, well... at least somebody's getting a laugh. You might as well tell it yourself, first, and own it. That's endearing. :)  
