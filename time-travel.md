@@ -4,10 +4,20 @@ Time moves on. Aging isn't a bad thing. Embrace it!
 Relish the time that does pass! Set up time travel for yourself:
 * Memory is strongly associated with taste / smell and music.
 * If you're absolutely delighted with a thing right now, don't worry about oversaturating your experience with it. Listen to it on repeat, until you hate it. Eat it for days or weeks, until it makes you feel sick to think about it. Experience it as a constant background to your daily life.
-* Then, let yourself hate it. Like a stop bath for holograms or photographs, this puts a hard stop on the time frame.
-* Later, when it pops up again, one whiff or strain will bring back a million crystal-clear images of that period: the people you loved, the things you did, the places you visited... captured time in a bottle or tape.
+* Then, let yourself hate it. Like a stop bath for holograms or photographs, this puts a hard edge on the time frame.
+* Later, when it pops up again, one whiff or strain will bring back a million crystal-clear images of that period: the people you loved, the things you did, the places you visited... like capturing time in a bottle or mixtape.
 
-I'm experimenting with ways to do this intentionally with perfume. Having trouble finding good smells, though... I remember that Bilal used [tomato](http://cbihateperfume.com/shop/perfumes-a-to-z/103) for a while, to associate with somebody special.
+I remember that Bilal carried [tomato scent](http://cbihateperfume.com/shop/perfumes-a-to-z/103) for a while, to associate with somebody special.
+
+Scents I'll always connect to:
+* lingering skunk smell (our dogs got sprayed one summer)
+* the laundry detergent bought in bulk at a co-op house in Ann Arbor
+* the citrus flowers along Mission St. in SF, in the spring
+* hand soap (from an old residence and from my mom's old office in Kansas)
+* the deodorant I wore on a certain trip
+* impossible-to-remove salad dressing oils from a restaurant job
+* fish and seaweed smells permeating an English seaside town we'd visit when I was a child
+* children's sunscreen
 
 ### You have plenty of time left to do stuff.
 I struggle with a constant feeling of urgency, which is awesome because it compels me to DO THINGS! NOW!!  
