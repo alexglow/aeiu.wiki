@@ -3,7 +3,7 @@
 Wonder at the world; a desire to investigate, to become engrossed in things, to listen to other people.  
 Exploration.  
 Poking at stuff that maybe you shouldn't.  
-Taking a new path, however small a diversion from the norm.
+Taking a new path, however small a divergence from the norm.
 
 I think it's an important part of love.
 
