@@ -1,11 +1,15 @@
 ...has obvious value. (I hope.)
 
-Wonder at the world; a desire to investigate, to become engrossed in things, to listen to other people.
+Wonder at the world; a desire to investigate, to become engrossed in things, to listen to other people.  
+Exploration.  
+Poking at stuff that maybe you shouldn't.  
+Taking a new path, however small a diversion from the norm.
 
 I think it's an important part of love.
 
 **balance**  
-Curiosity balances [[renaissance]]... it's nice to loop back around to things you've explored in the past, to dig deeper into old or established notions, to dive into your own psyche or that of another. To let yourself get sucked in, to go down the rabbit hole with something. To stick with a craft for years, long enough to partially understand how much you don't know.
+Curiosity complements [[renaissance]]... it's nice to loop back around to things you've explored in the past, to dig deeper into old or established notions, to dive into your own psyche or that of another. To let yourself get sucked in, to go down the rabbit hole with something. To stick with a craft for years, long enough to partially understand how much you don't know.  
+Also, the more you see of the world, the more you understand of the differences between people and the options available to you.
 
 **tenets**  
 * Look up!
