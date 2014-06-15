@@ -2,7 +2,7 @@ Friends, family, places you care about.
 Things you've invested your time and heart into.  
 Physical and mental artifacts thereof.  
 
-Be good to your friends, and gracious to any opponents you may have. (Yeah, that's not always possible. But that's why we have ideals, right? This is a mythology. I'm not fighting Gorgons over here.)  
+Be good to your friends, and gracious to any opponents you may have. (Yeah, that's not always possible. But that's why we have ideals, right? This is a mythology. I'm not fighting fricking Gorgons over here.)  
 
 Your afterlife is in your roots. I'm not really into the whole "consciousness continues after death". But all the little ways you impact the lives of those around you, all of these continue to affect their actions and stories and mannerisms after you leave, whether you're living or not. And this influences their interactions with other people, and your echo [[ripples|vibration]] on throughout humanity.  
 In a purely selfish light, supporting others makes you feel better about yourself. You become more awesome when you're able to help others do cool things. It's a bonus for everybody!  
@@ -13,8 +13,7 @@ In the same way, build roots by letting yourself absorb parts of your community:
 Roots balance [[adventure]]! You need them as a place to come back to, to give you courage for adventures. When you've positioned yourself strongly, you have more leeway to take risks.  
 
 **tenets**
-* try not to be a dick
-* If you're gonna be stupid, you've gotta be tough - [Matt](https://github.com/coffeemanmatt)'s dad
+* try not to be a dick.
 * [Always be a little kinder than is necessary](http://en.wikiquote.org/wiki/J._M._Barrie)
 * Take care!
 
