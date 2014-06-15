@@ -1,5 +1,4 @@
 The true root of this is that Alzheimer's runs in my family, and while I have only a crude understanding of its mechanisms, it's been proven that physical and mental activity help keep it at bay. Even if you don't have the genetic predisposition, living a certain way can help keep you healthy for [much longer](http://people.umass.edu/~psyc241/langerrodin.pdf) -- effectively extending your life. The goals and precepts here are certainly not requirements, but things that I think might help one live a more alive life.  
-[Aging, in and of itself, isn't bad](https://github.com/alexglow/aeiu/wiki/time-travel). Just don't fade away.  
 
 And what's the worst-case scenario here? Oh noooo, you built a life full of love, excitement, courage, and novelty for nothing.  
 
@@ -13,4 +12,6 @@ Like anything else, this isn't really to be taken seriously. The structures and 
 
 The structure is debatable, too... an ego at the center? Even if you define it as a point of awareness, there's that whole conundrum of "you're unconscious for part of the time you sleep, so if your identity as a being is made of awareness, do you go away?" And that's not even getting into the whole selflessness thing.
 
-Also, you achieve the Society's highest level by leaving it. How else could you have a Society built around exploration and flux? (This elegant solution was suggested by Ryan Saul.)
+Also, you achieve the Society's highest level by leaving it. How else could you have a Society built around exploration and flux? (This elegant solution was suggested by Ryan Saul.)  
+
+And of course, [aging, in and of itself, isn't bad](https://github.com/alexglow/aeiu/wiki/time-travel). Just don't fade away.  
