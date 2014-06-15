@@ -9,11 +9,13 @@ In a purely selfish light, supporting others makes you feel better about yoursel
 
 In the same way, build roots by letting yourself absorb parts of your community: values, [[shared experiences|cheersing]], points of view. You'll be richer!  
 
+You know that feeling you get, when you're into somebody - how everything they do and like becomes much more fascinating? Suddenly, you have an urge to explore that weird stuff they're into. That's amazing!  
+Even unrequited love doesn't mean you come away with nothing. Exploit your sudden delight in these new things. Build yourself up with it, and you'll _always_ get something out of a romantic experience.
+
 ### balance
 Roots balance [[adventure]]! You need them as a place to come back to, to give you courage for adventures. When you've positioned yourself strongly, you have more leeway to take risks.  
-
-Also, crushes are a pretty great way to tie these two together. You know that feeling you get, when you're into somebody - how everything they do and like becomes much more fascinating? Suddenly, you have an urge to explore everything they're into. That's amazing!  
-Unrequited love doesn't mean you come away with nothing. Exploit this sudden delight in new things. Build yourself up with it, and you'll _always_ get something out of a romantic experience.
+Indomitable spirit is not a purely individualistic trait. It's based just as much on having your own support network - or, even better, a variety of support networks. Don't put all your eggs in one basket, and all that. 
+(Incidentally, this is why cults like the Jehovah's Witnesses are so poisonous: they cut you off from your existing support networks, and replace them with a [monolithic and tyrannical](http://www.jwfacts.com/watchtower/disfellowship-shunning.php) one.)
 
 ### tenets
 * try not to be a dick.
