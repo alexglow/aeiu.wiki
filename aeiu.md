@@ -5,6 +5,6 @@ Take all the vowels - but with no o's - and you get AEIU. (And sometimes, "why?"
 It's pronounced "I-you": we're all in this together!  
 
 An aeiu works to advance their noos, and those around them.  
-Fortunately, the stronger you make yourself, in a positive way, the more you inspire others. Simply by living your own life to the fullest, you cause a [[ripple effect|vibration]] in the world. (Although you might also seek to be a direct force for good!)  
+This seems obvious, but - the stronger you make yourself, in a positive way, the more you are able to help others directly AND inspire others. Simply by living your own life to the fullest, you cause a [[ripple effect|vibration]].  
 
 Being an aeiu is kind of about transmitting and receiving [[vibrations|vibration]], and jumping out into [[the blue]].
