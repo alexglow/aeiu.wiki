@@ -9,15 +9,17 @@ In a purely selfish light, supporting others makes you feel better about yoursel
 
 In the same way, build roots by letting yourself absorb parts of your community: values, [[shared experiences|cheersing]], points of view. You'll be richer!  
 
-**balance**  
+###balance
 Roots balance [[adventure]]! You need them as a place to come back to, to give you courage for adventures. When you've positioned yourself strongly, you have more leeway to take risks.  
 
-**tenets**
+Also, crushes are a pretty great way to tie these two together. You know that feeling you get, when 
+
+### tenets
 * try not to be a dick.
 * [Always be a little kinder than is necessary](http://en.wikiquote.org/wiki/J._M._Barrie)
 * Take care!
 
-**symbol**  
+### symbol 
 This one pretty clearly implies different support structures you can build up.  
 But it mainly comes from the [Hackpen Hill crop circle](http://www.cropcircleconnector.com/2012/hackpenhill3/hackpenhill2012c.html), which I visited in 2012 with my sibling Andy, in the county where we were born.  
 ![roots](https://raw.github.com/alexglow/aeiu/master/symbols/roots.png)
