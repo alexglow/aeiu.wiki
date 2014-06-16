@@ -13,6 +13,6 @@ I want to linger a little longer, a little longer here with Y-O-U.
 It's such a special night, it doesn't seem just right that this should be our last goodbye.  
 But as the years go by, I think of you and sigh; this is goodnight, but not goodbye.
 
-It can also help to create something with a shared experience. That's how I end up with so much [[kipple]] ;_;
+It can also help to create something from a shared experience. That's how I end up with so much [[kipple]] ;_;
 
 * Note: This does NOT mean things like, "I can use whatever language I want because words only have the power that we give them, so I can use words that are historically attached to racism, despite being white, because you need to learn to let go and stop allowing this language to have power over you." ...Because NO.
