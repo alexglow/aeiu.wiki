@@ -15,6 +15,6 @@ It can also help to create something from a shared experience. That's how I end 
 
 ***
 
-Of course, ritual for ritual's sake can be hollow. The same motions that feel weighty for some are shallow and boring for others, or switch between them over time. It needs to be able to change. Tradition should blend with innovation. Icons created for good can be co-opted to oppress. And so on; you know the drill. Only hold onto these things as long as they are useful. (Including things like your little culty website...)
+Of course, ritual for ritual's sake can be hollow. The same motions that feel weighty for some are shallow and boring for others, or switch between them over time. It needs to be able to change. Tradition should blend with innovation. Icons created for good can be co-opted to oppress. And so on; you know the drill. Only hold onto these things as long as they are _useful_ (including things like your little culty website)...
 
 * Note: This does NOT mean things like, "I can use whatever language I want because words only have the power that we give them, so I can use words that are historically attached to racism, despite being white, because you need to learn to let go and stop allowing this language to have power over you." ...Because NO.
