@@ -7,14 +7,13 @@ LAUGH IRRESPONSIBLY.
 
 "If you want to go fast, go alone. If you want to go far, go together." - proverb
 
-***
-
+### components
 
 **Delight** gets broken down into two flavors:  
 * [[adventure]], or embracing adversity on the path to knowledge; and
 * [[curiosity]], which should be pretty obvious.  
 
-**symbol:**  
+### symbol  
 This one is based on my standard posture: a person flailing their arms about, in what is hopefully a kind of self-expression. It's also an abstract representation of someone throwing up the horns. \m/
 
 ![delight](https://raw.github.com/alexglow/aeiu/master/symbols/delight.png)
