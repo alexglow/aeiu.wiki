@@ -12,6 +12,7 @@ Stir:
 * a social disturbance
 * to agitate a liquid
 
+***
 Rot:
 * decay (English)
 * red (Russian)
@@ -38,8 +39,7 @@ Para:
 * for (Spanish)
 * stop (Spanish)
 
-...
-
+***
 Mono:
 * thing (Japanese)
 * one (Greek)
