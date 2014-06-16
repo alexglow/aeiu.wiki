@@ -1,6 +1,6 @@
-Industry is putting effort into things you care about. Working toward your values.
+**Industry** is putting effort into things you care about. Working toward your values.
 
-Creating art is a great way to work through difficult emotions. Me, I like to write crappy songs about my feelings. Keep having stupid feelings, keep writing crappy songs, and I will slowly improve.
+**Creating art** is a great way to work through difficult emotions. Me, I like to write crappy songs about my feelings. Keep having stupid feelings, keep writing crappy songs, and I will slowly improve.
 
 See: [that Ira Glass talk on creative work](http://vimeo.com/24715531). It takes a lot of work to get good at something. But you may want to do it because you're a fan of similar work you've seen. So, for a while, you will suck, and will know that you suck. But if you keep at it, maybe someday your work will inspire others. And in the meantime, your effort certainly will! :)  
 This also applies to [being](http://www.glaad.org/resources/ally) a good [ally](http://the-toast.net/2013/07/24/ally-phobia-the-worst-of-best-intentions/), for all kinds of causes.  
