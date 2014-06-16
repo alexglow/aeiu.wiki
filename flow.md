@@ -9,13 +9,13 @@ Go with the flow, if you're feeling it.
 
 "Follow your inspiration - swiftly guided by your intuition, informed by your heart, engaged with your mind." - Rich DDT
 
-***
+### components
 
 **Flow** governs two different areas:  
 * [[renaissance]], or broadness/adaptability, and
 * [[fortune]].
 
-**symbol:**  
+### symbol 
 It's based on a water molecule.  
 It includes your current self-perception in the center, but shows that there are other options as well. Consider alternatives.
 
