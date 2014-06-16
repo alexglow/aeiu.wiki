@@ -6,7 +6,7 @@ See: [that Ira Glass talk on creative work](http://vimeo.com/24715531). It takes
 This also applies to [being](http://www.glaad.org/resources/ally) a good [ally](http://the-toast.net/2013/07/24/ally-phobia-the-worst-of-best-intentions/), for all kinds of causes.  
 Or being a good significant other.  
 
-Also, one prototype is worth a billionty sketches. Seriously, just jump in and give your idea a try! Iterate.  
+Also, **one prototype** is worth a billionty sketches. Seriously, just jump in and give your idea a try! Iterate.  
 Even if that idea utterly faceplants, the experience will likely inspire something new, or teach you a new process to use on something else.  
 
 See: [a bunch](http://www.brainpickings.org/index.php/2013/05/23/uncommon-genius-stephen-jay-gould-connections-creativity/) of [successful dudes](http://knowledgeisnecessity.blogspot.com/2011/10/steve-jobs-making-connections-and.html) on how "creativity" is largely just making connections between seemingly disparate ideas.  
