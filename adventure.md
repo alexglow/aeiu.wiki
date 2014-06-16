@@ -1,6 +1,6 @@
 Adventure == Indomitable Spirit.
 
-**If you're gonna be stupid, you've gotta be tough.** - This one came from my buddy [Matt](https://github.com/coffeemanmatt)'s dad, as related by Matt.  
+**If you're gonna be stupid, you gotta be tough.** - This one came from my buddy [Matt](https://github.com/coffeemanmatt)'s dad, as related by Matt.  
 It doesn't say: don't be stupid.  
 It just means that you should be prepared to face the consequences of your adventures.
 
