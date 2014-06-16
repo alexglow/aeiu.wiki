@@ -3,6 +3,8 @@ Light acts like both a wave and a particle. (Thanks, [Mr. Hofstadter](http://blo
 
 Are you a thing? A state? An action? Oh, man! Maybe all three! You could check out these meanderings on [[vibration]].
 
+[[Don't hold on too tightly to what you are now.|renaissance]] You're defined by your actions! Do you want to be [[static|nothing]]?
+
 Relevant, pretentious couplet:  
 "As long as you've a shadow, there is light nearby;  
 And if you have no shadow, then you must learn to shine."  
