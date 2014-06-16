@@ -2,6 +2,7 @@ Ooblies: from "oublier", to forget.
 
 They want your life to be simple and free of identity, free of choice. They'd like to soothe and smoothe out those wrinkles in your brain.  
 Ooblies are advertisers. Similarity makes it easier to market stuff to us.  
+Ooblies are imaginary. Most people I think are ooblies probably do not think they are ooblies. Everyone has a bit of the ooblies in them. (Yes yes, [thetans](http://en.wikipedia.org/wiki/Body_thetan), whatever. I'm not a Scientologist. This isn't a new idea.)
 
 They will steal little bits of you. There are many ways to fight this, but chiefly: build onto yourself!  
 Build yourself with great variety; change and grow yourself.  
