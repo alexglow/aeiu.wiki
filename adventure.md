@@ -13,11 +13,11 @@ Each adventure is like a minigame that you complete to gain a load of XP. Testin
 You regret most the things that you didn't do. So, if you're on the fence, pick a side and jump off!  
 Adventure is about letting yourself be embarrassingly happy, yet not begrudging yourself sadness. Letting yourself be a bit naïve sometimes, and taking the ups and downs as signs of being alive. The willingness to get hurt.
 
-**balance**  
+### balance 
 Adventure's complement is [[roots]]. Bonds are strengthened by shared adversity. Having a safe place to return to allows you to jump off!  
 Besides, sometimes, you're going to feel down. And that's okay. Roots give you a source of strength, and help pull you back to yourself.
 
-**tenets**
+### tenets
 * "Get amongst it!" - Bear  
 * "yes" - Ping
 * Get out of the frying pan and get into the fire!
@@ -26,6 +26,6 @@ Besides, sometimes, you're going to feel down. And that's okay. Roots give you a
 * SCREW IT LET'S DO IT - the Own crew
 * "To stay awake all night adds a day to your life." - Frank Herbert, _Children of Dune_
 
-**symbol**  
+### symbol  
 This one is based on the top of [Sutro Tower](http://en.wikipedia.org/wiki/Sutro_Tower). I'll explain later (just get in the car!).  
 ![adventure](https://raw.github.com/alexglow/aeiu/master/symbols/adventure.png)
