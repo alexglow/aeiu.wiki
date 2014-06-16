@@ -12,5 +12,7 @@ But give the ooblies free rein, and they will be like piranha.
 It's so easy to sit on the couch and reddit all day.  
 It's so disappointing when you try a new food and it isn't as good as the other thing you usually order.  
 You might get hurt.  
+You might feel embarrassed.  
+You might suck at something.
 
 The ooblies are the ones who tell you to stay out of the sun in order to stave off wrinkles... or literally stick poison in your face to keep those imperfections away.
