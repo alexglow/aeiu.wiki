@@ -6,7 +6,7 @@ Ooblies are imaginary. Most people I think are ooblies probably do not think the
 
 They will steal little bits of you. There are many ways to fight this, but chiefly: build onto yourself!  
 Build yourself with great variety; change and grow yourself.  
-If you find a bit of [[Nothing|the-nothing]] inside of you - not the good receptive stillness, but a growing, gnawing Nothing - perhaps try something new that day.
+If you find a bit of [[Nothing|the-nothing]] inside of you - not the good receptive stillness, but a growing, gnawing Nothing - perhaps make an extra effort to try something new that day.
 
 "Losing" bits of yourself can be beneficial, like doctor fish nibbling away at the dead skin of your personality. No one can sustain a million different hobbies and still feel healthy.  
 But give the ooblies free rein, and they will be like piranha.  
