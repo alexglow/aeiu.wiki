@@ -6,13 +6,13 @@ Of course, [[we're all in it together|roots]], and you should [[do your best|ind
 
 Once in a while, take a step back and consider all the ways that you are ridiculously lucky.  
 
-**balance**  
+### balance  
 Fortune balances [[industry]]. Sometimes you're just in the right place at the right time. Inspiration can strike when you're doing nothing at all. And even if you're working hard, it may just not be the right time for your idea yet.
 
-**tenets**  
+### tenets  
 * make your own luck
 * all in!
 
-**symbol**  
+### symbol  
 This is the first one I invented - before the Society, but after the [[Stone Circle]]. It's not satanist or anything. Just a reflection of the fact that I feel incredibly lucky... of course, I don't literally always roll sixes. But I basically always roll sixes.
 ![fortune](https://raw.github.com/alexglow/aeiu/master/symbols/fortune.png)
