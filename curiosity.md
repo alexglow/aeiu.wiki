@@ -7,14 +7,14 @@ Taking a new path, however small a divergence from the norm.
 
 I think it's an important part of love.
 
-**balance**  
-Curiosity complements [[renaissance]]... it's nice to loop back around to things you've explored in the past, to dig deeper into old or established notions, to dive into your own psyche or that of another. To let yourself get sucked in, to go down the rabbit hole with something. To stick with a craft for years, long enough to partially understand how much you don't know.  
+### balance  
+**Curiosity** complements [[renaissance]]... it's nice to loop back around to things you've explored in the past, to dig deeper into old or established notions, to dive into your own psyche or that of another. To let yourself get sucked in, to go down the rabbit hole with something. To stick with a craft for years, long enough to partially understand how much you don't know.  
 Also, the more you see of the world, the more you understand of the differences between people and the options available to you.
 
-**tenets**  
+### tenets  
 * Look up!
 
-**symbol**  
+### symbol  
 This is loosely based on a bumblebee. Supposedly curious, these amiable creatures will headbutt you to warn you before they might sting.  
 They're also yellow and black - reminiscent of Curious Yellow, a central object in one of my favorite books, VURT.  
 And fuuuuuuuuurrrrthermooooooooorrrrre, it resembles a path leading into a rising sun / mountains: for exploration, and for staying up all night digging into your favorite new mystery.  
