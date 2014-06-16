@@ -24,7 +24,6 @@ Besides, sometimes, you're going to feel down. And that's okay. Roots give you a
 * Live with intensity!
 * Let's get INFAMOUS!  
 * "SCREW IT LET'S DO IT" - the Own crew
-* "Ride fast, take chances" - Ted
 * "To stay awake all night adds a day to your life." - Frank Herbert, _Children of Dune_
 
 ### symbol  
