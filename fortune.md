@@ -12,6 +12,7 @@ Fortune balances [[industry]]. Sometimes you're just in the right place at the r
 ### tenets  
 * make your own luck
 * all in!
+* "Ride fast, take chances" - Ted
 
 ### symbol  
 This is the first one I invented - before the Society, but after the [[Stone Circle]]. It's not satanist or anything. Just a reflection of the fact that I feel incredibly lucky... of course, I don't literally always roll sixes. But I basically always roll sixes.
