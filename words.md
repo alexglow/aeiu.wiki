@@ -42,5 +42,5 @@ Para:
 ***
 Mono:
 * thing (Japanese)
-* one (Greek)
+* singular (Greek)
 * monkey (Spanish)
