@@ -4,7 +4,7 @@ Which means that you can make anything meaningful (_to yourself_) just by decidi
 It's really nice to create little rituals. [[Cheersing]], for example, is a cultural one that I celebrate with delight! And taking people out to dinner with roses and candlelight and a nice tablecloth can be a powerful signifier that you care deeply for them. These are ways of tapping into deep cultural heritage, to ascribe meaning to events, linking the present moment to countless others in the past.
 
 Likewise, shared rituals - cutting each other's hair, weekly meetings at a special café, little shibboleths - bring small groups of people together.  
-Create new ones as you wish! Rituals for little things, rituals for big things. Rituals with groups, rituals for yourself. Things that (like Beltaine celebrations or peyote rituals) combine deep meaning and celebratory fun. They make your life rich! They create a mental space that helps you instantly connect to others, or to emotions or calmness within yourself.
+Create new ones as you wish! Rituals for little things, rituals for big things. Rituals with groups, rituals for yourself. Things that (like Beltaine celebrations or peyote rituals) combine deep meaning and celebratory fun. They make your life rich! They create a mental space that helps you instantly connect to others, or to emotions or calmness within yourself. Anything you do with _intention_, creating or following a pattern, can be a ritual.
 
 But ritual for ritual's sake can be hollow. The same motions that feel weighty for some are shallow and boring for others, or switch between them over time. It needs to be able to change. Tradition should blend with innovation. Icons created for good can be co-opted to oppress. And so on; you know the drill.
 
