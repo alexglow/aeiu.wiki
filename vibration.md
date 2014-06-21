@@ -1,3 +1,5 @@
+_"Many people believe that our lives end not when we die but when the very last person who knew us dies. Memory is part of it, yes, but I think it's much more than memory."_ -- Douglas Hofstadter
+
 This is probably the most hokey-sounding section; it grew out of some older ideas. Read at your own risk.
 
 **What's a vibration?**  
@@ -20,7 +22,6 @@ The way you are is made up of a millionty billionty influences from your genetic
 So, maybe a person is like an audio filter that shapes the waves that pass through it, and transmits them. But every object has its own resonant frequency as well.  
 When you interact with someone, you influence them in some way, and that's made up of all your previous influences. And that affects the other person, and from then on, they contain a little of your frequency. Maybe they retell your stupid joke about the brick. Maybe they act a little more surly to others for the rest of the day. But that influence ripples on through, diminishing at each remove.  
 
-_"Many people believe that our lives end not when we die but when the very last person who knew us dies. Memory is part of it, yes, but I think it's much more than memory."_ -- Douglas Hofstadter
 
 **What's oblivion?**  
 A slow fade, perhaps. Once you're gone, you could become more or less famous, and influence more or fewer people as time goes by. Either way, your influence keeps rippling on through humanity (and the world) (and the universe) until eventually it is negligible.  
