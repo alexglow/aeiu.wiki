@@ -1,4 +1,4 @@
-_"Many people believe that our lives end not when we die but when the very last person who knew us dies. Memory is part of it, yes, but I think it's much more than memory."_ -- Douglas Hofstadter
+_"Many people believe that our lives end not when we die but when the very last person who knew us dies. Memory is part of it, yes, but I think it's much more than memory."_ - Douglas Hofstadter
 
 This is probably the most hokey-sounding section; it grew out of some older ideas. Read at your own risk.
 
