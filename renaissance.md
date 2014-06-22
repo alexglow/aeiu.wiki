@@ -4,8 +4,6 @@ The ability to reinvent yourself. One of our most valuable powers!
 
 The poster child for renaissance is Buckaroo Banzai. Brain surgeon, rocket scientist, rock star... he's anything and everything, as the situation (or whimsy) demands. 
 
-"Harold, everyone has the right to make an ass out of themselves. You just can't let the world judge you too much." - Maude, _Harold and Maude_  
-
 ### balance  
 Renaissance complements [[curiosity]]. You need to be able to to jack out of whatever you're currently engrossed in: to adapt.
 
@@ -13,6 +11,8 @@ Renaissance complements [[curiosity]]. You need to be able to to jack out of wha
 * Stranger is stronger!
 * Everyone is a work in progress
 * Even the wingless can learn to fly.  
+* "Harold, everyone has the right to make an ass out of themselves. You just can't let the world judge you too much." - Maude, _Harold and Maude_  
+* It's okay to be wrong; it's not okay to stay wrong. - Sauce Labs (and probably other places)  
 
 ### symbol  
 This one is based on the Banzai Institute logo. It also kinda resembles the symbol for radioactivity (which can beget mutation).  
