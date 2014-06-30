@@ -5,7 +5,7 @@ Static:
 * unmoving
 * built-up electricity
 * stochastic noise on an electronic device  
-If you stay static, you become simply noise. No substance of its own; no meaningful change; used to cover up the actual sounds of the world (though it's nice and relaxing to listen to)...
+// If you stay static, you become simply noise. No substance of its own; no meaningful change; used to cover up the actual sounds of the world (though it's nice and relaxing to listen to)...
 
 Wake:
 * to come back to consciousness
