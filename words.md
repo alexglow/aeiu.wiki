@@ -40,12 +40,6 @@ Para:
 * stop (Spanish)
 
 ***
-Mono:
-* thing (Japanese)
-* singular (Greek)
-* monkey (Spanish)
-
-***
 Butt:
 * end (English)
 
@@ -98,3 +92,9 @@ Or:
 Row:
 * a stir, argument, di-stir-bance (English)
 * stir the water (English)
+
+***
+Mono:
+* thing (Japanese)
+* singular (Greek)
+* monkey (Spanish)
