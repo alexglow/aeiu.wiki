@@ -1,4 +1,5 @@
-Fun with words!
+Fun with words!  
+If you know of some awesome, dynamic way to automatically diagram this stuff, do share :)
 
 Static: if you stay static, you become noise. No substance of its own; no meaningful change; used to cover up the actual sounds of the world (though it's nice and relaxing to listen to).
 
@@ -86,15 +87,16 @@ Sin:
 * crime (English)
 * son (Russian, with leeway)
 
-Son (and variations thereon):
-* male child (English)
+Son:
 * sound (Spanish)
 * dream (Russian)
-* nearest star (homophone in English)
+* cut with a saw (English) -- saw: detected with sight (English)
+* by spelling: male child (English)
+* nearest star (homophone with English "son")
 
 Moon:
 * nearest moon (English)
-* show the butt (English)
+* show the butt (English) (full circle!!!)
 
 ***
 continuing from the start...
