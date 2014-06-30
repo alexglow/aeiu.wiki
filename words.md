@@ -44,3 +44,41 @@ Mono:
 * thing (Japanese)
 * singular (Greek)
 * monkey (Spanish)
+
+***
+Butt:
+* end (English)
+
+No:
+* but (Russian)
+* negative word (English)
+* possessive (Japanese)
+
+Yah:
+* positive word (German, Minnesotan)
+* I (Russian)
+
+Ai:
+* first person singular pronoun (English)
+* organ of sight (English)
+* positive word ("aye", English)
+* love ("ai", Japanese, Mandarin)
+
+Love:
+* nothing (Tennis)
+
+Nein:
+* negative word (German)
+* 9 (English)
+
+...further derailment...
+
+Nueve:
+* 9 (Spanish)
+
+Nuev@:
+* new (Spanish)
+
+New:
+* wellll... (Russian)
+* did k(no)w (English)
