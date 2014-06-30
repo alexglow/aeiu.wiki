@@ -82,3 +82,17 @@ Nuev@:
 New:
 * wellll... (Russian)
 * did k(no)w (English)
+
+***
+continuing from the start...
+
+Or:
+* metals in naturally-occurring stone (English)
+* gold (French)
+* over (English abbr.)
+* as an alternative (English)
+* implement for rowing (English)
+
+Row:
+* a stir, argument, di-stir-bance (English)
+* stir the water (English)
