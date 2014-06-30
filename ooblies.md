@@ -2,6 +2,7 @@ Ooblies: from "oublier", to forget.
 
 They want your life to be simple and free of identity, free of choice. They'd like to soothe and smoothe out those wrinkles in your brain.  
 Ooblies are advertisers. Similarity makes it easier to market stuff to us.  
+Ooblies are education advisors who support one-size-fits-all testing that doesn't really measure students' achievement, and the preparations for which suck up time better used for in-depth learning and exploration.  
 Ooblies are imaginary. Most people I think are ooblies probably do not think they are ooblies. Everyone has a bit of the ooblies in them. (Yes yes, [thetans](http://en.wikipedia.org/wiki/Body_thetan), whatever. I'm not a Scientologist. This isn't a new idea.)
 
 They will steal little bits of you. There are many ways to fight this, but chiefly: build onto yourself!  
@@ -17,3 +18,5 @@ You might feel embarrassed.
 You might suck at something.
 
 The ooblies are the ones who tell you to stay out of the sun in order to stave off wrinkles... or literally jab poison in your face to keep those imperfections away.
+
+Ooblies worship static.
