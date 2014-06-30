@@ -40,6 +40,8 @@ Para:
 * stop (Spanish)
 
 ***
+moving into homophones...
+
 Butt:
 * end (English)
 
@@ -78,6 +80,21 @@ New:
 * wellll... (Russian)
 * was familiar with (English)
 * young (English)
+
+Sin:
+* without (Spanish)
+* crime (English)
+* son (Russian, with leeway)
+
+Son (and variations thereon):
+* male child (English)
+* sound (Spanish)
+* dream (Russian)
+* nearest star (homophone in English)
+
+Moon:
+* nearest moon (English)
+* show the butt (English)
 
 ***
 continuing from the start...
