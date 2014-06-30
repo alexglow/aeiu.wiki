@@ -53,6 +53,7 @@ No:
 * but (Russian)
 * negative word (English)
 * possessive (Japanese)
+* to be familiar with (English)
 
 Yah:
 * positive word (German, Minnesotan)
@@ -81,7 +82,8 @@ Nuev@:
 
 New:
 * wellll... (Russian)
-* did k(no)w (English)
+* was familiar with (English)
+* young (English)
 
 ***
 continuing from the start...
