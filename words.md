@@ -17,6 +17,17 @@ Stir:
 * a social disturbance
 * to agitate a liquid
 
+Row:
+* a stir, argument, di-stir-bance (English)
+* stir the water (English)
+
+Or:
+* implement for rowing (English)
+* metals in naturally-occurring stone (English)
+* gold (French)
+* over (English abbr.)
+* as an alternative (English)
+
 ***
 Rot:
 * decay (English)
@@ -43,6 +54,10 @@ For:
 Para:
 * for (Spanish)
 * stop (Spanish)
+
+Por:
+* for (Spanish)
+* lacking gold (English)
 
 ***
 moving into homophones...
@@ -103,21 +118,20 @@ Moon:
 * show the butt (English) (full circle!!!)
 
 ***
-continuing from the start...
-
-Or:
-* metals in naturally-occurring stone (English)
-* gold (French)
-* over (English abbr.)
-* as an alternative (English)
-* implement for rowing (English)
-
-Row:
-* a stir, argument, di-stir-bance (English)
-* stir the water (English)
-
-***
 Mono:
 * thing (Japanese)
 * singular (Greek)
 * monkey (Spanish)
+
+One:
+* singular (English)
+* obtained as a prize (English)
+
+Ten:
+* 10 (English)
+* heaven(s) (Japanese)
+* have (imperative, Spanish)
+
+Has:
+* you have (Spanish)
+* butt (homophone-ish) (English)
