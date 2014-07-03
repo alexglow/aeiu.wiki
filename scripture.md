@@ -70,3 +70,8 @@ If the day and the night are such that you greet them with joy, and life emits a
 Daniel Keyes  
 
 “Although we know the end of the maze holds death... I see now that the path I choose through that maze makes me what I am. I am not only a thing, but also a way of being -- one of many ways -- and knowing the paths I have followed and the ones left to take will help me understand what I am becoming.”
+
+**Excerpt: _God Bless You, Mr. Rosewater_**  
+Kurt Vonnegut  
+
+Hello, babies. Welcome to Earth. It's hot in the summer and cold in the winter. It's round and wet and crowded. At the outside, babies, you've got about a hundred years here. There's only one rule that I know of, babies — "God damn it, you've got to be kind."
