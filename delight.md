@@ -7,6 +7,8 @@ LAUGH IRRESPONSIBLY.
 
 "If you want to go fast, go alone. If you want to go far, go together." - proverb
 
+["The party thing"](http://blogs.villagevoice.com/music/2014/08/ask_andrew_wk_explain_the_party_thing.php), according to Andrew WK
+
 ### components
 
 **Delight** gets broken down into two flavors:  
