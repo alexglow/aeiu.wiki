@@ -1,13 +1,18 @@
 "If the day and the night are such that you greet them with joy, and life emits a fragrance like flowers and sweet-scented herbs, is more elastic, more starry, more immortal — that is your success. All nature is your congratulation, and you have cause momentarily to bless yourself."  
-Henry David Thoreau - _Walden_
+Henry David Thoreau, _Walden_
 
 LAUGH IRRESPONSIBLY.
 
-"Broadcast your bliss to the world - radiate delight to make the world ignite, and the companions who share your path will follow, and your light will support one another." - Rich DDT
+"Broadcast your bliss to the world - radiate delight to make the world ignite, and the companions who share your path will follow, and your light will support one another."  
+_Rich DDT_
 
-"If you want to go fast, go alone. If you want to go far, go together." - proverb
+"If you want to go fast, go alone. If you want to go far, go together."  
+_proverb_
 
 ["The party thing"](http://blogs.villagevoice.com/music/2014/08/ask_andrew_wk_explain_the_party_thing.php), according to Andrew WK
+
+“A person who has good thoughts cannot ever be ugly. You can have a wonky nose and a crooked mouth and a double chin and stick-out teeth, but if you have good thoughts they will shine out of your face like sunbeams and you will always look lovely.”  
+Roald Dahl, _The Twits_
 
 ### components
 
