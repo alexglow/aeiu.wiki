@@ -38,4 +38,4 @@ One day, it will all be gone. Everything will disintegrate eventually; everythin
 
 Think about that mortifying thing you did. A, after a while, barely anybody even remembers it (unless you're famous); B, there's a whole world of other people to meet who have no idea; and C, someday, you will be gone, and so will they. Given the time span of the universe, how much does that idiotic thing matter? Who will remember it in seventy billion years (or however long)?  
 How much do you care about others' faux pas? Really care? If it's your enemy, you might delight in it.  
-If somebody else brings up your embarrassing story, well... at least somebody's getting a laugh. You might as well tell it yourself, first, and own it. That's endearing. :)  
+If somebody else brings up your embarrassing story, well... at least somebody's getting a laugh. You might as well tell it yourself, first, and own it. :)  
