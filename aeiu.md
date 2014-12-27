@@ -13,4 +13,4 @@ Being an aeiu is kind of about transmitting and receiving [[vibrations|vibration
 The Aeiu symbol originally comes from _[Gödel, Escher, Bach](http://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach)_ - a diagram of some type of protein. I used to dig through the book in my mom's university office, and fascinatedly drew chains and chains of these.  
 The symbol also resembles interlocked people putting their heads together, with bits that look like an "A" and an "S".
 
-![curiosity](https://raw.github.com/alexglow/alexglow/master/symbols/aeiu.svg)
+![curiosity](https://raw.githubusercontent.com/alexglow/aeiu/master/symbols/aeiu-symbol.svg)
