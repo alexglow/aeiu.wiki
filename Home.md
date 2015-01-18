@@ -24,4 +24,4 @@ The Aeiu Society was founded in 2013, to strengthen humanity and counteract the 
 ### readings
 * [[tenets]]  
 * [[scripture]]  
-* [[rituals]]
+* [[ritual]]
