@@ -9,7 +9,7 @@ And everything you do, say, learn – ideally, these connect somehow to the hear
 
 Don't hold onto the leaves too long. Make sure that the things you're doing still serve those goals (long-term fulfillment), flavored with short-term pleasure (delicious lemon butter!).
 
-==
+•••
 
 Of course, until they really open up to you, you can't see the heart of anyone else's artichoke.  
 They do things you don't understand or agree with.  
