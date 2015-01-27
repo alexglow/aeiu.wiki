@@ -5,7 +5,7 @@ You scrape the leaves with your teeth, because a little bit of the heart adheres
 You dip them in liquid gold...
 
 You have values, you have goals, you have desires. They are the heart of the artichoke, the ultimate reasons why you act.  
-And everything you do, say, learn – ideally, these connect somehow to the heart. If they are not attached at the base, already scraped, remember but perhaps discard them.  
+And everything you do, say, learn – ideally, these connect somehow to the heart. If they are not attached at the base, already scraped, remember but [[perhaps|ritual]] discard them.  
 
 Don't hold onto the leaves too long. Make sure that the things you're doing still serve those goals (long-term fulfillment), flavored with short-term pleasure (delicious lemon butter!).
 
