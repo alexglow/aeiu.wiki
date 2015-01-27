@@ -18,6 +18,6 @@ But even if somebody else's artichoke looks different on the outside, maybe they
 Take abortion: everybody wants fewer dead babies, right?  
 They just don't agree on what a "baby" is, and how – or whether – such a life should be weighed against that of a woman in varying situations.  
 To me, the solution is obviously to promote sex ed and access to contraception... if the heart of the artichoke is to not kill, that makes things much better for everyone. Babies, prebabies, unbabies, mothers, premothers, unmothers...  
-But people get bogged down in the leaves that were used to encapsulate that heart, before these solutions were culturally available. Old rules and traditions that used to make some sense now do not.  
+But people get bogged down in leaves that used to encapsulate that heart, before these solutions were culturally available. Old rules and traditions that used to make some sense now do not.  
 Still, they're surrounded by some leaves that do...  
 Aargh.  
