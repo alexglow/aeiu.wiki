@@ -1,9 +1,7 @@
 ...has obvious value. (I hope.)
 
 Wonder at the world; a desire to investigate, to become engrossed in things, to listen to other people.  
-Exploration.  
-Poking at stuff that maybe you shouldn't.  
-Taking a new path, however small a divergence from the norm.
+The ability to lose yourself, sinking deeply into a beloved subject or work of art or relationship. (or faraway Mars...)  
 
 I think it's an important part of love.
 
