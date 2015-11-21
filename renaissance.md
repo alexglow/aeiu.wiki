@@ -4,6 +4,8 @@ The ability to reinvent yourself. One of our most valuable powers!
 
 The poster child for renaissance is Buckaroo Banzai. Brain surgeon, rocket scientist, rock star... he's anything and everything, as the situation (or whimsy) demands.  
 
+Renaissance doesn't necessarily happen all at once. In fact, I'm not sure that's possible. But you can hone your mental body like a [[bodybuilder|selfbuilding]]: add and subtract.
+
 ### balance  
 Renaissance complements [[curiosity]]. You need to be able to to jack out of whatever you're currently engrossed in: to adapt.
 
