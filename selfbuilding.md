@@ -11,6 +11,7 @@ On the other hand, make sure that you are leaving yourself [[strength|grounding]
 If someone is bringing you down, drop the weight.  
 Follow your gut feelings.  
 Take time to lie fallow and recalibrate. Unless you sit with just yourself and reflect every once in a while, it's hard to make quick decisions about important things.  
+When was the last time you thought about what's important to you? Don't let it go stale.  
 What's the heart of your [[artichoke|artichokes]]? What are your deepest dreams, values, and desires? How can you get there?  
 It's about being present: Don't work only for your future self, and likewise, don't feel beholden to your past self's decisions, or the sunk cost fallacy, or the way you thought you should feel about something.
 
