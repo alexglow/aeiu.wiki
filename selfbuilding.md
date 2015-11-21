@@ -12,4 +12,4 @@ Follow your gut feelings.
 Take time to lie fallow and recalibrate. Unless you sit with just yourself and reflect every once in a while, it's hard to make quick decisions about important things.  
 What's the heart of your [[artichoke|artichokes]]? What are your deepest dreams, values, and desires? How can you get there?  
 
-I guess you could say that "strongest choice" is about picking things up, and authenticity is about paring them down. Bulking and cutting, as bodybuilders say. :)
+"Strongest choice" is about picking things up, and authenticity is about paring them down. Bulking and cutting, as bodybuilders say. :)
