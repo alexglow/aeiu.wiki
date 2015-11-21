@@ -5,6 +5,7 @@ You've got to keep moving, keep [[changing|renaissance]], to stay ahead of the [
 Keep building new bits onto yourself. Keep trying new things, and see what sticks!  
 Explore this beautiful world.  
 Learn about yourself.  
+Face your fears and get stronger!
 
 On the other hand, make sure that you are leaving yourself [[strength|grounding]].  
 If someone is bringing you down, drop the weight.  
