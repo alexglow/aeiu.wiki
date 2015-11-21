@@ -13,6 +13,7 @@ Follow your gut feelings.
 Take time to lie fallow and recalibrate. Unless you sit with just yourself and reflect every once in a while, it's hard to make quick decisions about important things.  
 Don't let your beliefs go stale.  
 What's the heart of your [[artichoke|artichokes]]? What are your deepest dreams, values, and desires? How can you get there?  
-It's about being present: Don't work only for your future self, and likewise, don't feel beholden to your past self's decisions, or the sunk cost fallacy, or the way you thought you should feel about something.
+It's about being present: Don't work only for your future self, because your values will change, and don't feel beholden to your past self's decisions, or the sunk cost fallacy, or the way you thought you should feel about something.  
+Spend as much of your time as possible doing awesome stuff. Try to make it your job. Try to make even your dreams lucid!
 
 "Strongest choice" is about picking things up, and authenticity is about paring them down. Bulking and cutting, as bodybuilders say. :)
