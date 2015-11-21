@@ -1,6 +1,9 @@
 Ooblies: from "oublier", to forget.
 
 They want your life to be simple and free of identity, free of choice. They'd like to soothe and smoothe out those wrinkles in your brain.  
+Make you closed, hollow, identical to the rest.  
+A simple "o".
+
 Ooblies are advertisers. Similarity makes it easier to market stuff to us.  
 Ooblies are education advisors who support one-size-fits-all testing that doesn't really measure students' achievement, and the preparations for which suck up time better used for in-depth learning and exploration.  
 Ooblies are imaginary. Most people I think are ooblies probably do not think they are ooblies. Everyone has a bit of the ooblies in them. (Yes yes, [thetans](http://en.wikipedia.org/wiki/Body_thetan), whatever. I'm not a Scientologist. This isn't a new idea.)
@@ -9,7 +12,7 @@ They will steal little bits of you. There are many ways to fight this, but chief
 Build yourself with great variety; change and grow yourself.  
 If you find a bit of [[Nothing|the-nothing]] inside of you - not the good receptive stillness, but a growing, gnawing Nothing - perhaps make an extra effort to try something new that day.
 
-"Losing" bits of yourself can be beneficial, like doctor fish nibbling away at the dead skin of your personality. No one can sustain a million different hobbies and still feel healthy.  
+[["Losing" bits of yourself|selfbuilding]] can be beneficial, like doctor fish nibbling away at the dead skin of your personality. No one can sustain a million different hobbies and still feel healthy.  
 But give the ooblies free rein, and they will be like piranha.  
 It's so easy to sit on the couch and reddit all day.  
 It's so disappointing when you try a new food and it isn't as good as the other thing you usually order.  
