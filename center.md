@@ -1,11 +1,12 @@
 At the center is some light. Guess what! It's you!  
 Light acts like both a wave and a particle. (Thanks, [Mr. Hofstadter](http://blog.ounodesign.com/wp-content/uploads/2009/12/Wave-particle.jpg)!) If you put the two together, it looks kinda like a question mark! Delightful.
 
-Are you a thing? A state? An action? Oh, man! Maybe all three! You could check out these meanderings on [[vibration]].
+Are you a thing? A state? An action? Oh, man! Maybe all three! You could check out these meanderings on [[vibration]].  
 
-[[Don't hold on too tightly to what you are now.|renaissance]] You're defined by your actions! Do you want to be [[static|ooblies]]?
+[[Don't hold on too tightly to what you are now.|renaissance]] You're defined by your actions! Do you want to be [[static|ooblies]]?  
+You are constantly presented with alternative options: do you decide based on authenticity, or on the strongest choice?
 
-Relevant, pretentious couplet:  
+Pretentious couplet, re: being light:  
 "As long as you've a shadow, there is light nearby;  
 And if you have no shadow, then you must learn to shine."  
 This [[belief]] actually helps me find courage sometimes at night.
