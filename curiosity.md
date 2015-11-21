@@ -13,7 +13,7 @@ Also, the more you see of the world, the more you understand of the differences 
 * Look up!
 
 ### symbol  
-This is loosely based on a bumblebee. Supposedly curious, these amiable creatures will headbutt you to warn you before they might sting.  
+This is loosely based on a bumblebee. Supposedly curious, these amiable creatures will also warn you before they might sting, by headbutting you. And that's adorable.  
 They're also yellow and black - reminiscent of Curious Yellow, a central object in one of my favorite books, VURT.  
-And fuuuuuuuuurrrrthermooooooooorrrrre, it resembles a path leading into a rising sun / mountains: for exploration, and for staying up all night digging into your favorite new mystery.  
+And fuuuuuuuuurrrrthermooooooooorrrrre, it resembles a path leading into a setting or rising sun / moon and mountains: for exploration, and for staying up all night together digging into your favorite new mystery – a person, a place, a thing.  
 ![curiosity](https://raw.github.com/alexglow/aeiu/master/symbols/wonder.png)
