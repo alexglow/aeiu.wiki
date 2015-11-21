@@ -1,4 +1,4 @@
-"To absent friends."
+[["To absent friends."|cheersing]]
 
 Ahhhh, missing things is wonderful. It's such a privilege to have things that are worth missing.
 
