@@ -9,7 +9,7 @@ You are constantly presented with alternative options: do you decide based on [[
 Pretentious couplet, re: being light:  
 "As long as you've a shadow, there is light nearby;  
 And if you have no shadow, then you must learn to shine."  
-This [[belief]] actually helps me find courage sometimes at night.
+A [[belief]] that actually helps me find courage sometimes at night.
 
 Alan Watts:  
 "You are a thing that the universe is doing, just as a wave is a thing that the ocean is doing."
