@@ -8,7 +8,7 @@ Ooblies are advertisers. Similarity makes it easier to market stuff to us.
 Ooblies are education advisors who support one-size-fits-all testing that doesn't really measure students' achievement, and the preparations for which suck up time better used for in-depth learning and exploration.  
 Ooblies are imaginary. Most people I think are ooblies probably do not think they are ooblies. Everyone has a bit of the ooblies in them. (Yes yes, [thetans](http://en.wikipedia.org/wiki/Body_thetan), whatever. I'm not a Scientologist. This isn't a new idea.)
 
-They will steal little bits of you. There are many ways to fight this, but chiefly: build onto yourself!  
+They will steal little bits of you. There are many ways to fight this, but chiefly: [[build onto yourself!|selfbuilding]]  
 Build yourself with great variety; change and grow yourself.  
 If you find a bit of [[Nothing|the-nothing]] inside of you - not the good receptive stillness, but a growing, gnawing Nothing - perhaps make an extra effort to try something new that day.
 
