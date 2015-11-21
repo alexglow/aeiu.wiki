@@ -1,6 +1,6 @@
 **Grounding** is your base. Without a base, you can't jump to anywhere!  
 
-"Listen to your heart - it is the source of grounded embodiment and the seat of emotional clarity." - contributed by Rich DDT
+"Listen to your heart - it is the source of grounded embodiment and the seat of emotional clarity." _- contributed by Rich DDT_
 
 ### components
 
