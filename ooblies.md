@@ -2,7 +2,7 @@ Ooblies: from "oublier", to forget.
 
 They want your life to be simple and free of identity, free of choice. They'd like to soothe and smoothe out those wrinkles in your brain.  
 Make you closed, hollow, identical to the rest.  
-A simple "o".
+A simple [["o"|o]]].
 
 Ooblies are advertisers. Similarity makes it easier to market stuff to us.  
 Ooblies are education advisors who support one-size-fits-all testing that doesn't really measure students' achievement, and the preparations for which suck up time better used for in-depth learning and exploration.  
