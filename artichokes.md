@@ -26,5 +26,6 @@ Still, they're accompanied by some leaves of truth...
 and the few leaves that do make sense keep people holding onto the outdated, harmful bits as well.  
 "In these old (books, ways, etc.) is wisdom." Sure, but lots of problems and misunderstandings and prejudices as well. And there are other ways to get your recommended daily values of empathy and growth.  
 
-Science outgrows some leaves, and so they should be allowed to fall and rot and breed new understandings. But if you see those leaves as pages of a whole, monolithic book, you think that removing a page destroys it. After centuries, it's crystallized, latticed together with threads of arguments connecting all the different individual passages and ideas, so to break one part seems to shatter the whole.  
+Science outgrows some leaves, and so they should be allowed to fall and rot and breed new understandings. Once the heart is gone from the artichoke leaf, put it in the compost.  
+But if you see those leaves as pages of a whole, monolithic book, you think that removing a page destroys it. After centuries, it's crystallized, latticed together with threads of arguments connecting all the different individual passages and ideas, so to break one part seems to shatter the whole.  
 Aargh.  
