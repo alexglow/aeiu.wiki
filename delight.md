@@ -4,7 +4,7 @@ Henry David Thoreau, _Walden_
 LAUGH IRRESPONSIBLY.
 
 "Broadcast your bliss to the world - radiate delight to make the world ignite, and the companions who share your path will follow, and your light will support one another."  
-_Rich DDT_
+_- contributed by Rich DDT_
 
 "If you want to go fast, go alone. If you want to go far, go together."  
 _proverb_
