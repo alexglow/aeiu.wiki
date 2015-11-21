@@ -2,7 +2,7 @@ What'll you choose?
 
 It's good to make the "strongest choice" your default, as it's put by Lady Red Beacham. What will challenge you?  
 You've got to keep moving, keep [[changing|renaissance]], to stay ahead of the [[ooblies]].  
-Keep building new bits onto yourself. Keep trying new things, and see what sticks!  
+Keep building new bits onto yourself. Try new things, and see what sticks!  
 Explore this beautiful world.  
 Learn about yourself.  
 Chase your fears and get stronger!
