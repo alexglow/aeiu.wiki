@@ -20,6 +20,6 @@ You might get hurt.
 You might feel embarrassed.  
 You might suck at something.
 
-The ooblies are the ones who tell you to stay out of the sun in order to stave off wrinkles... or literally jab poison in your face to keep those imperfections away.
+The ooblies are the ones who tell you to stay out of the sun in order to stave off wrinkles... or literally jab poison in your face to keep imperfections away.
 
 The ooblies worship static.
