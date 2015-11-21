@@ -7,7 +7,7 @@ Wing it!
 
 Go with the flow, if you're feeling it.
 
-"Follow your inspiration - swiftly guided by your intuition, informed by your heart, engaged with your mind." - Rich DDT
+"Follow your inspiration - swiftly guided by your intuition, informed by your heart, engaged with your mind." _- contributed by Rich DDT_
 
 ### components
 
