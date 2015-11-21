@@ -8,7 +8,7 @@ Let it burn and breathe the smoke, and seek the heart of your Artichoke!_
 And of course, then, there's **[[artichokes]]**.
 
 The **dedal de oro**, or California poppy, means "keep climbing".  
-Seen first halfway up a mountain in Chile, when I was getting exhausted. A little cup of gold, meaning "you can do it"...  
+Seen first halfway up a mountain in Chile, at the point of exhaustion. A little cup of gold, meaning "you can do it"...  
 And then years later in Actual California.
 
 The white **hibiscus** flower, seen in a dream about dancing along a riverbank. Eating small white hibiscus buds. Meaning freedom, social freedom, romantic freedom.  
