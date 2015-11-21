@@ -16,5 +16,5 @@ Renaissance complements [[curiosity]]. You need to be able to to jack out of wha
 * "The very same people who are good sometimes / Are the very same people who are bad sometimes. / It's funny, but it's true. / It's the same, isn't it, for me and..." - [Mr. Rogers](http://www.neighborhoodarchive.com/music/songs/sometimes_people_are_good.html)
 
 ### symbol  
-This one is based on the Banzai Institute logo. It also kinda resembles the symbol for radioactivity (which can beget mutation).  
+This one is based on the Banzai Institute logo. It also resembles the symbol for radioactivity (which begets mutation).  
 ![renaissance](https://raw.github.com/alexglow/aeiu/master/symbols/renaissance.png)  
