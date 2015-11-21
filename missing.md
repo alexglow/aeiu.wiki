@@ -16,4 +16,4 @@ And then again, there are some things that will always feel [[just like before|t
 
 "'Tis better to have loved and lost..."
 
-It's JOMO – the joy of missing out. You know awesome things are going on elsewhere, but there's time for that another day. And right now, you're loving where you are.
+It's JOMO – the joy of missing out. You know awesome things are going on elsewhere, but there's time for that another day. You got too many recommendations for your short trip, so I guess you'll have to come back another time. And right now, you're loving where you are.  
