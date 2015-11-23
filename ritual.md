@@ -15,7 +15,7 @@ It can also help to create something from a shared experience. That's how I end 
 ***
 
 Of course, ritual for ritual's sake can be hollow. The same motions that feel weighty for some are shallow and boring for others, or switch between them over time. It needs to be able to change. Tradition should blend with innovation. Icons created for good can be co-opted to oppress. And so on; you know the drill. Only hold onto these things as long as they are _useful_ (including things like your little culty website)...  
-Keep the bits that matter, the bits that stay true. Keep it meaningful.
+Keep the bits that matter, [[the bits that stay true|artichokes]]. Keep it meaningful.
 
 ***
 
