@@ -7,9 +7,14 @@ You dip them in liquid gold...
 You have values, you have goals, you have desires. They are the heart of the artichoke, the ultimate reasons why you act.  
 And everything you do, say, learn – ideally, these connect somehow to the heart. If they are not attached at the base, already scraped, remember but [[perhaps|ritual]] discard them.  
 
-Make sure that the things you're doing still serve the heart (long-term fulfillment), flavored with short-term pleasure (delicious lemon butter!).
+Keep your eye on the heart, and don't hold on too tightly to the leaves: This also means, update your plans to reflect the present reality. In [[ritual]], I mentioned the Six Month Plan: to save up for half a year and then "jump off" from tech support into, ideally, something more fulfilling.  
+Two months into the Six Month Plan, I was offered an amazing job. This was really exciting, but I wasn't sure whether or not I should take it.  
+And my friend said: "If your six month plan doesn't involve taking your dream job, maybe your plans should change."  
+...Right on.
 
-•••
+Make sure that the things you're doing still serve the heart of long-term fulfillment. The leaves are individual pleasures and triumphs, flavored with the delicious lemon butter of [[making every second count.|cron-jobs]]
+
+***
 
 Of course, until they really open up to you, you can't see the heart of anyone else's artichoke.  
 They do things you don't understand or agree with.  
