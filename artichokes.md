@@ -4,6 +4,8 @@ You eat the artichoke because its heart is delicious.
 You scrape the leaves with your teeth, because a little bit of the heart adheres to each.  
 You dip them in liquid gold...
 
+Check in, from time to time, and make sure that the things you're doing still serve the heart of long-term fulfillment. The leaves are individual pleasures and triumphs, flavored with the delicious lemon butter of [[making every second count.|cron-jobs]]
+
 You have values, you have goals, you have desires. They are the heart of the artichoke, the ultimate reasons why you act.  
 And everything you do, say, learn – ideally, these connect somehow to the heart. If they are not attached at the base, already scraped, remember but [[perhaps|ritual]] discard them.  
 
@@ -11,8 +13,6 @@ Keep your eye on the heart, and don't hold on too tightly to the leaves: This al
 Two months into the Six Month Plan, I was offered an amazing job. This was really exciting, but I wasn't sure whether or not I should take it.  
 And my friend said: "If your six month plan doesn't involve taking your dream job, maybe your plans should change."  
 ...Right on.
-
-Make sure that the things you're doing still serve the heart of long-term fulfillment. The leaves are individual pleasures and triumphs, flavored with the delicious lemon butter of [[making every second count.|cron-jobs]]
 
 ***
 
