@@ -25,5 +25,5 @@ Industry's complement is **[[fortune]]**. Not everything is achieved through wor
 * "None of my inventions came by accident. I see a worthwhile need to be met and I make trial after trial until it comes. What it boils down to is one per cent inspiration and ninety-nine per cent perspiration." - [Thomas Edison](http://en.wikiquote.org/wiki/Thomas_Edison) (though he was hardly a flawless person)
 
 ### symbol  
-This one is based on a hex nut (used in building things). I'm told it also resembles some notations for the chemical formula of benzene, which is appropriately used for fuel.  
+This one is based on a hex nut (used in building things). It also resembles one notations of the chemical formula for [benzene](https://en.wikipedia.org/wiki/Benzene), which is – appropriately – used for fuel. The chemical structure for benzene famously came to Kekulé in a dream.  
 ![industry](https://raw.github.com/alexglow/aeiu/master/symbols/industry.png)
