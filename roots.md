@@ -23,6 +23,9 @@ Indomitable spirit is not a purely individualistic trait. It's based just as muc
 * [Always be a little kinder than is necessary](http://en.wikiquote.org/wiki/J._M._Barrie)
 * Take care!
 
+### soundtrack
+* [Hasta La Raíz!](http://songexploder.net/natalia-lafourcade)
+
 ### symbol 
 This one pretty clearly implies different support structures you can build up.  
 But it mainly comes from the [Hackpen Hill crop circle](http://www.cropcircleconnector.com/2012/hackpenhill3/hackpenhill2012c.html), which I visited in 2012 with my sibling, in the county where we were born.  
