@@ -1,7 +1,7 @@
 aeiu (pl. Aeiu): a person who lives for curiosity, mental and physical development, wonder and exploration, and interpersonal ties. Aeiu have been around since the dawn of humanity. You don't need to be in the Society to be an aeiu; most are not.
 
 Aeiu work to promote the [noos](http://en.wikipedia.org/wiki/Nous):  
-Take all the vowels - but no Os - and you get AEIU. (And sometimes, "why?")  
+Take all the vowels - but no Os - and you get AEIU. (And sometimes "why?")  
 It's pronounced "I-you": we're all in this together!  
 
 An aeiu works to advance their noos, and those around them.  
