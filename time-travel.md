@@ -19,6 +19,15 @@ Scents I'll always connect to:
 * fish and seaweed smells permeating an English seaside town we'd visit when I was a child
 * children's sunscreen
 
+### Dunbar's gambit
+In _Catch-22_, [Dunbar](www.goodreads.com/quotes/496826-dunbar-loved-shooting-skeet-because-he-hated-every-minute-of) shoots skeet and cultivates boredom in hospital, because time supposedly moves more slowly when you're bored or occupied with unpleasant tasks. Likewise, a character in [_SMBC_](http://smbc-comics.com/comic/the-miserable-streak) subjects herself to endless novel tortures. Their gambit is that it's a form of perceptual life extension. SMBC gets it half-right.
+
+Sure, if you're afraid of dying the next moment, the boredom approach works. But if you _keep living_, those memories will compress and vanish. It's like that time never existed. Monotonous or novel, you're erasing it completely.
+
+OTOH, if you've ever spent a few days hopping from place to place, party to party, group to group, you'll look at yourself and say: That one thing was just _yesterday morning?!_ It's only _Saturday night_, and I still have a whole Sunday ahead of me? **What luxury!** You've crammed days and days of living into a few short hours! Do more things, do more NOVEL things, more INTERESTING things, and – pleasant or no – you will feel you've lived an eon. And if some of those things are bad, you'll have more perspective, more wisdom, and more appreciation for the things that go right.
+
+Pursue new things like you're chasing eternity. Try weird jobs and date weird people. [Stranger is stronger](https://github.com/alexglow/aeiu/wiki/tenets)!
+
 ### You have plenty of time left to do stuff.
 I struggle with a constant feeling of urgency, which is awesome because it compels me to DO THINGS! NOW!!  
 But sometimes, it freezes me: it seems like there is so much interesting stuff to do, and I don't know where to start, and there are little things holding up each process so that I'm not sure which is easiest and fastest to complete, and it seems like I rarely complete anything because there are always 18 _un_finished things I'm working on... and, and...  
