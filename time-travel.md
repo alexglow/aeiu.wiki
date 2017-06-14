@@ -12,12 +12,12 @@ I remember that Bilal carried [tomato scent](http://cbihateperfume.com/shop/perf
 Scents I'll always connect to:
 * lingering skunk smell (our dogs got sprayed one summer)
 * the laundry detergent bought in bulk at a co-op house in Ann Arbor
-* the citrus flowers along Mission St. in SF, in the spring
+* the Victorian box flowers and wild fennel of San Francisco
 * hand soap (from an old residence and from my mom's old office in Kansas)
-* the deodorant I wore on a certain trip
+* the deodorant I wore on study-abroad
 * impossible-to-remove salad dressing oils from a restaurant job
 * fish and seaweed smells permeating an English seaside town we'd visit when I was a child
-* children's sunscreen
+* children's sunscreen, from those first summers in Kansas
 
 ### Dunbar's gambit
 In _Catch-22_, [Dunbar](www.goodreads.com/quotes/496826-dunbar-loved-shooting-skeet-because-he-hated-every-minute-of) shoots skeet and cultivates boredom in hospital, because time expands when you're bored or occupied with unpleasant tasks. Likewise, a character in [_SMBC_](http://smbc-comics.com/comic/the-miserable-streak) subjects herself to endless novel tortures. Perceptual life extension through misery-induced time dilation. SMBC gets it half-right...
