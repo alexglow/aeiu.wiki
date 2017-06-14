@@ -1,6 +1,6 @@
 Eat, sleep, shower, brush teeth, urinate, commute, wait for things...
 
-Make the time in between as rich as possible. Each time you run a cron job, have you done something cool since the last one?
+Make the [time](https://github.com/alexglow/aeiu/wiki/time-travel) in between as rich as possible. Each time you run a cron job, have you done something cool since the last one?
 
 How can you make the time you spend on cron jobs better?
 
