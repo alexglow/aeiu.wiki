@@ -30,7 +30,7 @@ Pursue new things like you're chasing eternity. Try weird jobs and date weird pe
 
 ### You have plenty of time left to do stuff.
 I struggle with a constant feeling of urgency, which is awesome because it compels me to DO THINGS! NOW!!  
-But sometimes, it freezes me: it seems like there is so much interesting stuff to do, and I don't know where to start, and there are little things holding up each process so that I'm not sure which is easiest and fastest to complete, and it seems like I rarely complete anything because there are always 18 _un_finished things I'm working on... and, and...  
+But sometimes, it paralyzes me: it seems like there is so much interesting stuff to do, and I don't know where to start, and there are little things holding up each process so that I'm not sure which is easiest and fastest to complete, and it seems like I rarely complete anything because there are always 18 _un_-finished things I'm working on... and, and...  
 
 Well, settle down.  
 
