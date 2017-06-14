@@ -26,7 +26,7 @@ Sure, if you're afraid of dying the next moment, the boredom approach works. But
 
 OTOH, if you've ever spent a few days hopping from place to place, party to party, group to group, you'll look at yourself and say: That one thing was just _yesterday morning?!_ It's only _Saturday night_, and I still have a whole Sunday ahead of me? **What luxury!** You've crammed days and days of living into a few short hours! Do more things, do more NOVEL things, more INTERESTING things, and – pleasant or no – you will feel you've lived an eon. And if some of those things are bad, you'll have more perspective, more wisdom, and more appreciation for the things that go right.
 
-Pursue new things like you're chasing eternity. Try weird jobs and date weird people. [Stranger is stronger](https://github.com/alexglow/aeiu/wiki/tenets)!
+Pursue new things like you're chasing eternity. Try weird jobs and date weird people. [Stranger is stronger!](https://github.com/alexglow/aeiu/wiki/tenets)
 
 ### You have plenty of time left to do stuff.
 I struggle with a constant feeling of urgency, which is awesome because it compels me to DO THINGS! NOW!!  
