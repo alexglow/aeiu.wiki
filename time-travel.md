@@ -20,7 +20,7 @@ Scents I'll always connect to:
 * children's sunscreen
 
 ### Dunbar's gambit
-In _Catch-22_, [Dunbar](www.goodreads.com/quotes/496826-dunbar-loved-shooting-skeet-because-he-hated-every-minute-of) shoots skeet and cultivates boredom in hospital, because time supposedly moves more slowly when you're bored or occupied with unpleasant tasks. Likewise, a character in [_SMBC_](http://smbc-comics.com/comic/the-miserable-streak) subjects herself to endless novel tortures. Their gambit is that it's a form of perceptual life extension. SMBC gets it half-right.
+In _Catch-22_, [Dunbar](www.goodreads.com/quotes/496826-dunbar-loved-shooting-skeet-because-he-hated-every-minute-of) shoots skeet and cultivates boredom in hospital, because time expands when you're bored or occupied with unpleasant tasks. Likewise, a character in [_SMBC_](http://smbc-comics.com/comic/the-miserable-streak) subjects herself to endless novel tortures. Their gambit is that it's a form of perceptual life extension. SMBC gets it half-right.
 
 Sure, if you're afraid of dying the next moment, the boredom approach works. But if you _keep living_, those memories will compress and vanish. It's like that time never existed. Monotonous or novel, you're erasing it completely.
 
