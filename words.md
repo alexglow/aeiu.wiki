@@ -68,7 +68,7 @@ Butt:
 No:
 * but (Russian)
 * negative word (English)
-* possessive (Japanese)
+* genitive/possessive (Japanese)
 * to be familiar with (English)
 
 Yah:
@@ -78,8 +78,8 @@ Yah:
 Ai:
 * first person singular pronoun (English)
 * organ of sight (English)
-* positive word ("aye", English)
-* love ("ai", Japanese, Mandarin)
+* assent (English)
+* love (Japanese, Mandarin)
 
 Love:
 * nothing (Tennis)
@@ -124,7 +124,7 @@ Mono:
 * monkey (Spanish)
 
 One:
-* singular (English)
+* 1 (English)
 * obtained as a prize (English)
 
 Ten:
@@ -135,3 +135,11 @@ Ten:
 Has:
 * you have (Spanish)
 * butt (homophone-ish) (English)
+
+***
+human-tree correspondences:
+* trunk
+* limb
+* crown
+* crotch
+* burl(y)
