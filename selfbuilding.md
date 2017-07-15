@@ -17,3 +17,5 @@ It's about being present: Don't work only for your future self, because your val
 Spend as much of your time as possible doing awesome stuff. Try to make it your job. Try to make even your dreams lucid!
 
 "Strongest choice" is about picking things up, and authenticity is about paring them down. Bulking and cutting, as bodybuilders say. :)
+
+Be sure to [[motivate yourself|the-chant]], however works for you!
