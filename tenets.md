@@ -10,7 +10,7 @@ A tenet is any little axiom that seems to fit in with this general scheme we've 
 * look up!
 * If you're gonna be stupid, you gotta be tough.
 * Fail by action!
-* Ad Astra Et Cetera
+* [Ad Astra Et Cetera](https://github.com/alexglow/aeiu/wiki/AD-ASTRA-ET-CETERA)
 
 And, most generally, the TL;DR of this entire thing:  
 1. Have adventures  
