@@ -1,4 +1,4 @@
-**Industry** is putting effort into things you care about. "What you do is what you will do."
+**Industry** is putting effort into things you care about – and not into things that don't advance your goals. "What you do is what you will do."
 
 **Creating art** is a great way to work through difficult emotions. Me, I like to write crappy songs about my feelings. Keep having stupid feelings, keep writing crappy songs, and I will slowly improve.
 
