@@ -1,4 +1,4 @@
-Mutagen (the Aeiu Society) was founded in 2013, to strengthen humanity and counteract the nefarious influence of the ooblies.
+The Aeiu Society was founded in 2013, to strengthen humanity and counteract the nefarious influence of the ooblies. Its philosophy is Mutagen.
 
 [[origin]]
 
