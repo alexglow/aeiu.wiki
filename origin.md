@@ -15,3 +15,7 @@ The structure is debatable, too... an ego at the center? Even if you define it a
 Also, you achieve the Society's highest level by leaving it. How else could you have a Society built around exploration and flux? (This elegant solution was suggested by Ryan Saul.)  
 
 And of course, [aging, in and of itself, isn't bad](https://github.com/alexglow/aeiu/wiki/time-travel). Just don't fade away...
+
+--
+
+As a side note, this wasn't originally inspired by [Earthseed](https://en.wikipedia.org/wiki/Earthseed) – I read _The Parable of the Sower_ after five years of developing Mutagen – but there is definitely a strong philosophical connection. It is _so good_, and you should explore it, if you like this!
