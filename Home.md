@@ -20,6 +20,7 @@ The Aeiu Society was founded in 2013, to strengthen humanity and counteract the 
 * [[delight]]  
     * [[adventure]]  
     * [[curiosity]]  
+* [[outer trigon]]
 
 ### readings
 * [[tenets]]  
