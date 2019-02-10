@@ -31,7 +31,7 @@ Well, that got morbid.
 But, just: don't fade away.
 
 ### Further ramblings
-**States of matter:** I arrived at the "vibration" thing eight years ago, and took it rather more seriously at the time. The conceit is: we know of (basically) four states of matter, and they progress from the most concrete/stable/low-energy to the most yielding/entropic/high-energy in this order: solid, liquid, gas, plasma. So, what comes next? (Science knows. But I didn't.) And what's the "highest" level?  
+**States of matter:** I arrived at the "vibration" thing as a college freshman, and took it rather more seriously at the time. The conceit is: we know of (basically) four states of matter, and they progress from the most concrete/stable/low-energy to the most yielding/entropic/high-energy in this order: solid, liquid, gas, plasma. So, what comes next? (Science knows. But I didn't.) And what's the "highest" level?  
 From a crude grasp of string theory, a few other concepts, and a bit of creativity, we conclude that the most essential form of matter is simply a vibration. Everything is, at some incredibly basic level, made simply of some kind of movement.  
 **Electricity:** Electricity is just a word for the movement of electrons. It pulses your heart (and other muscles).  
 **Non-Newtonian fluids:** You're just like a big bowl of [cornstarch and water](https://www.youtube.com/watch?v=3zoTKXXNQIU), a happenstance glooping-together of matter. But by staying in dynamic motion, your identity takes shape and defies gravity. Keep moving and buzzing to stay alive. And sometimes, let yourself relax and become fluid; don't be too [resistant](https://www.youtube.com/watch?v=f2XQ97XHjVw) to influence.  
