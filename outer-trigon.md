@@ -27,7 +27,7 @@ Linking Roots and Renaissance, Cedar reminds us that to let go and move forward 
 
 I sent out small sticks of cedar one New Year, laser-etched with the Aeiu symbol. This poem accompanied them:  
 For bridges burned and rightly so;  
-For fingers burned when you couldn't say no;
+For fingers burned when you couldn't let go;
 For midnight oil, and muscles' toil,  
 And hearts that told you yes or no...  
 For all that's burned within you, either  
