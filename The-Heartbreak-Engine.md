@@ -13,7 +13,7 @@ Sadness and anger become tolerable when I put them to use. It's a way forward, e
 
 The symbol represents a broken heart, with a period below (for the determination it inspires), framed by an arrow (directing that energy).
 
-PATCHES:
+### Patches
 
 Things are pretty dire right now, with border camps and persecution of minorities, attacks on reproductive freedom, and ecological collapse. It's easy to feel overwhelmed and powerless.  
 I made these patches as a way to encourage people to make monthly donations to organizations that help. To create them, I had to finally wrap up an Indiegogo campaign from eight years ago, to show that I am trustworthy and to show myself that I can follow through. I've finally "earned" my embroidery machine.  
