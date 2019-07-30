@@ -2,7 +2,7 @@ Use difficult feelings to drive art; to drive change.
 
 Inspiration can come from any mood, at any time, but when I'm in pain, my brain tends to spin-cycle on the problem, repeating the same thoughts over and over.
 Turning those feelings into songs helps break the cycle, articulate/understand the emotions, *and* create something that might be beautiful.
-Plus, the more I write, the better I will be at creating music. The more I sing the songs, the better I'll be at playing them. It's like journaling, but produces something that means more to me. [FUNCTIONAL MUSIC]
+Plus, the more I write, the better I will be at creating music. The more I sing the songs, the better I'll be at playing them. It's like journaling, but produces something that means more to me. [Functional Music](http://alexglow.com/pages/20161209/functionalmusic.html)
 Also, I usually end the song in a way that resolves the conflict or brings me to a place of stability and looking ahead.
 
 It metabolizes the difficult experience into something beautiful.
