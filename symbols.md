@@ -8,7 +8,7 @@ It's a bit complicated... In the center is the inner trigon.
 
 Each hex balances the one opposite.
 
-The outer trigon is made of:
+The [[outer trigon]] is made of:
 * [[dedal de oro]] (left), [[industry]] and [[curiosity]]: "keep climbing"  
 * [[hibiscus]] (right), [[adventure]] and [[fortune]]: personal freedom  
 * [[cedar]] (bottom), [[web]] and [[renaissance]]: remembrance and new beginnings  
