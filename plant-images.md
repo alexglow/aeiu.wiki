@@ -13,4 +13,4 @@ And then years later in Actual California.
 
 The white **[[hibiscus]]** flower, seen in a dream about dancing along a riverbank. Eating small white hibiscus buds. Meaning freedom, social freedom, romantic freedom.  
 
-I think that's all I got. :)
+I think that's all I got, for now. :)
