@@ -1,5 +1,4 @@
 Roughly the canon from 2013-2018.
-
 ![big hex](https://raw.github.com/alexglow/aeiu/master/symbols/big%20hex%20colors.png)
 
 * [[Center]]: a person I guess
