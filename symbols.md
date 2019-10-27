@@ -8,7 +8,7 @@ This page brings it all together! Here is a 2D representation of the hex and two
 
 **The [[outer trigon]] is made of:**
 * [[dedal de oro]] (left), [[industry]] and [[curiosity]]: "keep climbing"  
-* [[hibiscus]] (right), [[adventure]] and [[fortune]]: personal freedom  
+* [[hibiscus]] (right), [[adventure]] and [[fortune]]: personal freedom, self-determination  
 * [[cedar]] (bottom), [[web]] and [[renaissance]]: remembrance and new beginnings  
 
 Each hex balances the one opposite.
