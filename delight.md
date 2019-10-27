@@ -11,7 +11,7 @@ _proverb_
 
 ["The party thing"](http://blogs.villagevoice.com/music/2014/08/ask_andrew_wk_explain_the_party_thing.php), according to Andrew WK
 
-* "Yes, and..." – improv
+"Yes, and..." – improv
 
 “A person who has good thoughts cannot ever be ugly. You can have a wonky nose and a crooked mouth and a double chin and stick-out teeth, but if you have good thoughts they will shine out of your face like sunbeams and you will always look lovely.”  
 Roald Dahl, _The Twits_
