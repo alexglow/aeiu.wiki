@@ -19,4 +19,5 @@ In the [old mode](https://github.com/alexglow/aeiu/wiki/symbols-old), just one s
 
 In the new mode, each hex is connected to its right neighbor in one trigon, and to its left neighbor in the other trigon. The inner trigon (top) is connected to the [[center]]: radiance, wave/particle duality, questioning. The outer trigon (bottom) is connected to the [[artichoke|artichokes]].
 
-<img src="https://raw.github.com/alexglow/aeiu/master/symbols/symbols-2019/aeiu-2019-vert.png" width="300"> 
+Here is an unhelpful diagram.
+<img src="https://raw.github.com/alexglow/aeiu/master/symbols/symbols-2019/aeiu-2019-vert.png" width="400">
