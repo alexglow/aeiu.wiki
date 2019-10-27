@@ -1,4 +1,4 @@
-In the outer trigon, Hibiscus combines [[Fortune]] and [[Adventure]]: daring to follow our hearts and chance the consequences. Striking out – into the unknown, and sometimes in the baseball sense. :)
+In the [[outer trigon]], Hibiscus combines [[Fortune]] and [[Adventure]]: daring to follow our hearts and chance the consequences. Striking out – into the unknown, and sometimes in the baseball sense. :)
 
 I had a dream, where we danced on the shores of a glowing river, and ate small clustered buds of hibiscus flowers... it was not allowed, but it was what I wanted, and in the end, I knew it was the right choice. Even if it hurt others. ([Here is a song of mine about the dream.](https://soundcloud.com/alexglow/hibiscus))
 
