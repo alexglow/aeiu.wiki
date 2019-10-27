@@ -15,6 +15,9 @@ Each hex balances the one opposite.
 
 Check out the [zines](https://github.com/alexglow/aeiu/tree/master/scripture) if it helps :)
 
+Together, they all make this 2D shape:
+<img src="https://raw.github.com/alexglow/aeiu/master/symbols/symbols-2019/base.jpeg" width="50%"> 
+
 ### In 3D
 
 In the [old mode](https://github.com/alexglow/aeiu/wiki/symbols-old), just one side of the crystal existed: the center, then the inner trigon hanging from it, then the hex hanging from that.
