@@ -13,8 +13,10 @@ This page brings it all together! Here is a 2D representation of the hex and two
 
 Each hex balances the one opposite.
 
+### In 3D
+
 In the [old mode](https://github.com/alexglow/aeiu/wiki/symbols-old), just one side of the crystal existed: the center, then the inner trigon hanging from it, then the hex hanging from that.
 
-In the new mode, each hex is connected to its right neighbor in one trigon, and to its left neighbor in the other trigon.
+In the new mode, each hex is connected to its right neighbor in one trigon, and to its left neighbor in the other trigon. The inner trigon (top) is connected to the [[center]]: radiance, wave/particle duality, questioning. The outer trigon (bottom) is connected to the [[artichoke|artichokes]].
 
 <img src="https://raw.github.com/alexglow/aeiu/master/symbols/symbols-2019/aeiu-2019-vert.png" width="300"> 
