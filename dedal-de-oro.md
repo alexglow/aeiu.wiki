@@ -7,4 +7,6 @@ In 2013, I went on a bike camping trip in California, and as we charged up the o
 
 We've come a long way, and we'll keep climbing.
 
-![industry](https://raw.github.com/alexglow/aeiu/master/symbols/symbols-2019/dedaldeoro.jpeg)
+===
+
+<img src="https://raw.github.com/alexglow/aeiu/master/symbols/symbols-2019/dedaldeoro.jpeg" width="300px"> 
