@@ -21,7 +21,6 @@ Besides, sometimes, you're going to feel down. And that's okay. Roots give you a
 * "Get amongst it!" - Bear  
 * Look up!  
 * "yes" - Ping
-* "yes, and" – improv
 * Get out of the frying pan and get into the fire!
 * Live with intensity!
 * Let's get INFAMOUS!  
