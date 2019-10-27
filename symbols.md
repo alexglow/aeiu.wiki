@@ -13,6 +13,8 @@ This page brings it all together! Here is a 2D representation of the hex and two
 
 Each hex balances the one opposite.
 
+Check out the [zines](https://github.com/alexglow/aeiu/tree/master/scripture) if it helps :)
+
 ### In 3D
 
 In the [old mode](https://github.com/alexglow/aeiu/wiki/symbols-old), just one side of the crystal existed: the center, then the inner trigon hanging from it, then the hex hanging from that.
