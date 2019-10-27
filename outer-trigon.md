@@ -5,8 +5,11 @@ However, it also bears a connection to its other neighbor – and these pairs ha
 
 Forming an outer, inverted triangle are the Dedal de Oro, Hibiscus, and Cedar.
 
-### [[dedal de oro]] // a California poppy: "keep climbing"
+### [[dedal de oro]]
+// a California poppy: "keep climbing"
 
-### [[hibiscus]] // personal freedom and self-determination
+### [[hibiscus]]
+// personal freedom and self-determination
 
-### [[cedar]] // remembrance and new beginnings
+### [[cedar]]
+// remembrance and new beginnings
