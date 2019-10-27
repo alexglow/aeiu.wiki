@@ -1,7 +1,7 @@
 This page brings it all together! Here is a 2D representation of the hex and two trigons.
 <img src="https://raw.github.com/alexglow/aeiu/master/symbols/symbols-2019/aeiu-2019-triangle-nolines.png" width="100%"> 
 
-**In the middle here is the [[inner trigon]].**
+**In the middle here is the [[inner trigon]]:**
 * [[grounding]] (left), composed of [[industry]] (far left) and [[web]] (bottom left)  
 * [[flow]] (right), composed of [[renaissance]] (bottom right) and [[fortune]] (far right)  
 * [[delight]] (top), composed of [[adventure]] (top right) and [[curiosity]] (top left)
