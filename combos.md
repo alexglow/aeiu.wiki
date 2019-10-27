@@ -5,7 +5,7 @@ One possible feeder cycle:
 * We are able to jump into the unknown
 * We find something good
 * We delve into it and learn
-* We become well-rounded, experienced
+* We become experienced, well-rounded
 * We are able to perceive the way things are going
 * We are able to channel that energy
 * To create a positive future. (For our whole web, and so it continues...)
