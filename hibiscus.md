@@ -1,5 +1,11 @@
 Fortune and Adventure: daring to follow our hearts and chance the consequences. Striking out – into the unknown, and sometimes in the baseball sense. :)
 
-I had a dream, where we danced on the shores of a glowing river, and ate small clustered buds of hibiscus flowers... it was not allowed, but it was what I wanted, and in the end, I knew it was the right choice. Even if it hurt others. ([Here is a song about the dream.](https://soundcloud.com/alexglow/hibiscus))
+I had a dream, where we danced on the shores of a glowing river, and ate small clustered buds of hibiscus flowers... it was not allowed, but it was what I wanted, and in the end, I knew it was the right choice. Even if it hurt others. ([Here is a song of mine about the dream.](https://soundcloud.com/alexglow/hibiscus))
 
 Acknowledge the truth, the roll of the dice. Don't martyr yourself to soften the inevitable.
+
+Another theme song for this one: [Freedom '90](https://www.youtube.com/watch?v=FaEjDk3lgcI). All we have to do now is take these lies and [[make them true|artichokes]] somehow.
+
+===
+
+<img src="https://raw.github.com/alexglow/aeiu/master/symbols/symbols-2019/hibiscus.jpeg" width="300px"> 
