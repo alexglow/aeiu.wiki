@@ -5,8 +5,8 @@ It's been pretty helpful, sometimes; particularly when strong emotions come, I c
 
 Now, they have slightly different meanings, Delight especially. But they still form the core of the philosophy.  
 
-Each hex symbol is connected to one of its neighbors through the inner trigon.  
-It also bears a connection to its other neighbor – via the [[outer trigon]]. They are more reactive, situation-based, whereas the Inner Trigon is more about personal values.
+The inner trigon connects each hex symbol to one of its neighbors.  
+It's also connected to its other neighbor via the [[outer trigon]]. Those tenets are more reactive, situation-based, whereas the Inner Trigon is more about personal values.
 
 These three, the Inner Trigon, are also connected to the [[artichoke|artichokes]].
 
