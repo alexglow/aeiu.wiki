@@ -6,3 +6,5 @@ As we reached the point where we could see the river snaking into the smog bowl 
 In 2013, I went on a bike camping trip in California, and as we charged up the one massive hill between us and the campsite, I saw the same small golden flowers. Here, they're called the California poppy.
 
 We've come a long way, and we'll keep climbing.
+
+![industry](https://raw.github.com/alexglow/aeiu/master/symbols/symbols-2019/dedaldeoro.jpeg)
