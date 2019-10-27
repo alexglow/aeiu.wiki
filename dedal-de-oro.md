@@ -1,3 +1,5 @@
+### Keep climbing!
+
 In the [[outer trigon]], the Dedal de Oro combines [[Industry]] and [[Curiosity]]: the will to work toward your goals, and the pleasure of delving deeply into something, becoming it. Committing to the experience.
 
 In 2008, I studied abroad in Chile and took a week's vacation to the mountains. I went on a day trip up one of the mountains, and as we climbed, I began to falter. It was a lot of exertion in the bright, cold, thin air.  
