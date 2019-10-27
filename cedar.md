@@ -1,4 +1,4 @@
-For remembrance and new beginnings.
+### for remembrance and new beginnings.
 
 Linking [[Roots]] and [[Renaissance]] in the [[outer trigon]], Cedar reminds us that to let go and move forward does not necessarily mean forgetting or discounting past experiences. And remembering the past doesn't mean that we are stuck there, or locked into those feelings and actions. We can transform our lives according to experience – in fact, that's the only way to bring lasting, positive change. (Ash is a great fertilizer...)  
 
