@@ -1,11 +1,10 @@
 This page brings it all together!
+<img src="https://raw.github.com/alexglow/aeiu/master/symbols/symbols-2019/aeiu-2019-triangle-nolines.png" width="100%"> 
 
-<img src="https://raw.github.com/alexglow/aeiu/master/symbols/symbols-2019/aeiu-2019-nobase.png" width="100%"> 
-
-* [[Center]]: a person I guess. Radiance (wave/particle duality); constantly questioned and remade.
-* Green: [[grounding]], composed of [[industry]] and [[roots]]  
-* Blue: [[flow]], composed of [[renaissance]] and [[fortune]]  
-* Red: [[delight]], composed of [[adventure]] and [[curiosity]]
+It's a bit complicated... In the center is the inner trigon.
+* Left: [[grounding]], composed of [[industry]] and [[web]]  
+* Right: [[flow]], composed of [[renaissance]] and [[fortune]]  
+* Top: [[delight]], composed of [[adventure]] and [[curiosity]]
 
 Each hex balances the one opposite.
 
