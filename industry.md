@@ -21,12 +21,13 @@ Side note: if you do something for fun, and you'd like to do it for money, publi
 ### balance
 Industry's complement is **[[fortune]]**. Not everything is achieved through work -- but you can increase your own luck by working toward what you want, paying attention to your environment, and spreading the word.
 
-### tenets
+### axioms
 * Everybody is a work in progress.
 * The best way to get out of something is to get into something. Get out of the frying pan, get into the fire :)  
 * "The best way to complain is to make things." — James Murphy, LCD Soundsystem   
 * "The best way to predict your future is to create it." – Abraham Lincoln, supposedly
 * Perfect is the enemy of Good  
+* Even the wingless can learn to fly
 
 ### symbol  
 This one is based on a hex nut (used in building things). It also resembles one notations of the chemical formula for [benzene](https://en.wikipedia.org/wiki/Benzene), which is – appropriately – used for fuel. The chemical structure for benzene famously came to Kekulé in a dream.  
