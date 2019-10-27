@@ -3,8 +3,8 @@ One possible feeder cycle:
 * We build our chosen family, friends, home bases, self-knowledge
 * We feel grounded, on a secure foundation
 * We are able to jump into the unknown
-* We find something good
-* We delve into it and learn
+* We find interesting things
+* We delve into them and learn
 * We become experienced, well-rounded
 * We are able to perceive the way things are going
 * We are able to channel that energy
