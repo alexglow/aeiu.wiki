@@ -1,3 +1,5 @@
+Exploring what all these things actually mean...
+
 One possible feeder cycle:  
 [[Web]] --> [[Grounding]] --> [[Adventure]] --> [[Curiosity]] --> [[Industry]] --> [[Renaissance]] --> [[Flow]] --> [[Fortune]] --> [[Delight]]  
 * We build our chosen family, friends, home bases, self-knowledge
