@@ -6,7 +6,7 @@ One possible feeder cycle:
 * We feel grounded, on a secure foundation
 * We are able to jump into the unknown
 * We find interesting things
-* We delve into them and learn
+* We delve into them, learn, and build
 * We become experienced, well-rounded
 * We are able to perceive the way things are going
 * We are able to channel that energy
