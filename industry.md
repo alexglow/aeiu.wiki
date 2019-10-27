@@ -23,10 +23,10 @@ Industry's complement is **[[fortune]]**. Not everything is achieved through wor
 
 ### tenets
 * Everybody is a work in progress.
-* The best way to complain is to make something!  
-* The best way to get out of something is to get into something.  
+* The best way to get out of something is to get into something. Get out of the frying pan, get into the fire :)  
+* "The best way to complain is to make things." — James Murphy, LCD Soundsystem   
+* "The best way to predict your future is to create it." – Abraham Lincoln, supposedly
 * Perfect is the enemy of Good  
-* "None of my inventions came by accident. I see a worthwhile need to be met and I make trial after trial until it comes. What it boils down to is one per cent inspiration and ninety-nine per cent perspiration." - [Thomas Edison](http://en.wikiquote.org/wiki/Thomas_Edison) (though he was hardly a flawless person)
 
 ### symbol  
 This one is based on a hex nut (used in building things). It also resembles one notations of the chemical formula for [benzene](https://en.wikipedia.org/wiki/Benzene), which is – appropriately – used for fuel. The chemical structure for benzene famously came to Kekulé in a dream.  
