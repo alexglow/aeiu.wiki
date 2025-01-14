@@ -1,12 +1,12 @@
 Scripture is any piece of art that seems to fit with our general scheme here.
 
-### Music
+## Music
 * [Hold On Tight](https://www.youtube.com/watch?v=ErK17-ZwCo8)
 
-### Large groups of words
+## Large groups of words
 * _Momo_ (Michael Ende)
 
-### Smaller groups of words
+## Smaller groups of words
 **_Edmund Pollard_**  
 Edgar Lee Masters, _The Spoon River Anthology_
 
