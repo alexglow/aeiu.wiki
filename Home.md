@@ -4,7 +4,7 @@ The Aeiu Society was founded in 2013, to strengthen humanity and counteract the 
 
 // The core of this work still stands (and may well be updated again as I reach for tools to dig out of burnout). It's essentially expanded the definition of "obligations", within the concept of "live life to the fullest, as long as your obligations are taken care of", to include a broader concept of civic and global awareness.
 
-// ...I also used the term "NPC" in one or two places, meaning that one should strive to have agency and meaning. Unfortunately, this has been co-opted by some communities as a derogatory term for those they see as sheeple or whatever. Ughhh (I'll edit those out eventually)
+// ...I also used the term "NPC" in one or two places – to convey that one might strive for openness, agency, and meaning in life, rather than simply going through the rote actions of day-to-day existence. Unfortunately, this has been co-opted by some communities as a derogatory term for those they see as sheeple or whatever. Ughhh (I'll edit those out eventually)
 
 [[origin]]
 
