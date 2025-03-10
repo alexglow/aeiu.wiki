@@ -8,14 +8,14 @@ What a sap.
 
 **caveat aeiu**
 
-Like anything else, this isn't really to be taken seriously. The structures and divisions are made-up, but I like devising systems and organizing things and inventing symbols for them. They aren't perfect, and they shift. And I actually like circles. Circles are all right.  
+Don't take it too literally, okay? The structures and divisions are made-up, but I like devising systems and organizing things and inventing symbols for them. They aren't perfect, and they shift. Some of the people with featured writings may turn out to be stinkers. And I actually like circles. Circles are all right.  
 
-The structure is debatable, too... an ego at the center? Even if you define it as a point of awareness, there's that whole conundrum of "you're unconscious for part of the time you sleep, so if your identity as a being is made of awareness, do you go away?" And that's not even getting into the whole selflessness thing.
+The structure is debatable, too... an ego at the center? Seems iffy. And even if you define it as simply a point of view, there's that whole conundrum of "you're unconscious for part of the time you sleep, so if your identity is made of awareness, do you go away?" And that's not even getting into the whole non-attachment thing.
 
-Also, you achieve the Society's highest level by leaving it. How else could you have a Society built around exploration and flux? (This elegant solution was suggested by Ryan Saul.)  
+Also, NB: you achieve the Society's highest level by leaving it. How else could you have a Society built around exploration and flux? (This elegant solution was suggested by Ryan Saul.)  
 
 And of course, [aging, in and of itself, isn't bad](https://github.com/alexglow/aeiu/wiki/time-travel). Just don't fade away...
 
 --
 
-As a side note, this wasn't originally inspired by [Earthseed](https://en.wikipedia.org/wiki/Earthseed) – I read _The Parable of the Sower_ after five years of developing Mutagen – but there is definitely a strong philosophical connection. It is _so good_, and you should explore it, if you like this!
+As a side note, this wasn't originally inspired by [Earthseed](https://en.wikipedia.org/wiki/Earthseed) – I read _The Parable of the Sower_ after five years of developing Mutagen – but there is definitely a strong philosophical connection. It is _so good_, and if you like this, you should explore it too!
